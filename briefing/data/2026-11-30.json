@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-30",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "White House says chip controls will tighten if Nvidia's newest chips reached China",
+          "points": [
+            "NEC director Kevin Hassett told CNN the US will tighten safeguards if the latest Nvidia chips are confirmed in China, but would not confirm they are",
+            "Bloomberg reported two Chinese firms installed Blackwell chips in a Shanghai data centre linked to Alice Huang of Megaspeed, which Commerce blacklisted on 23 November",
+            "Nvidia reinstated Jensen Huang as CEO on 23 November after Trump pressed the board; Rep. Michael McCaul called that intervention a national security risk",
+            "Huang testifies to House committees on 1 and 3 December (US time); Ro Khanna says he will ask whether China got the most advanced chips"
+          ],
+          "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
+          "update": false
+        },
+        {
+          "headline": "Nvidia now vets neoclouds' customer lists before allocating GPUs",
+          "points": [
+            "Smaller cloud providers must disclose each end customer and its capacity needs before Nvidia allocates chips",
+            "Nvidia can pull allocated chips if a data centre runs late",
+            "A guideline from Nvidia's legal team caps China-based firms at 51% of a neocloud's customers",
+            "Non-investment-grade buyers need a ready site, capital in place and committed offtake, concentrating more counterparty risk on Nvidia's judgement"
+          ],
+          "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia",
+          "update": false
+        },
+        {
+          "headline": "Hackers breached the US Air Force's Cloud One platform",
+          "points": [
+            "Reuters sources say the intrusion was found within the past month during an upgrade; attacker identity and any data theft are unconfirmed",
+            "One source says a software flaw gave access to the control plane; migrations were paused, app updates blocked and some admin rights revoked",
+            "Cloud One runs on Microsoft, Amazon, Oracle and Google infrastructure, with Leidos as prime contractor; US Cyber Command was called in"
+          ],
+          "url": "https://www.itnews.com.au/news/hackers-breach-us-air-forces-flagship-computing-platform-630702",
+          "update": false
+        },
+        {
+          "headline": "Exploited Azure API Management flaw may have exposed customer API keys, including HIBP's",
+          "points": [
+            "Microsoft found the flaw on 18 November and closed the access path on 19 November, but credentials taken before then were not revoked",
+            "Updated advisory widens scope to Key Vault secrets referenced by APIM; v2 tiers and the Consumption tier are not affected",
+            "Have I Been Pwned told subscribers to rotate API keys as a precaution; Troy Hunt called Microsoft's messaging vague and says there is no public incident page",
+            "Norway's NSM named Equinor and Skagerak Energi among those hit"
+          ],
+          "url": "https://www.itnews.com.au/news/have-i-been-pwned-pwned-by-exploited-azure-flaw-probably-not-founder-says-630687",
+          "update": false
+        },
+        {
+          "headline": "College Board takes CSS Profile offline after an AI-assisted breach",
+          "points": [
+            "Attackers hit the account sign-up and CSS Profile financial aid systems; names and emails of a subset of users were exposed and some password resets triggered",
+            "College Board says sophisticated AI tools were involved; a spokesperson reportedly pointed to ARTEX, the open-source AI pentest framework the FBI warned about on 13 November",
+            "A separate breach at an unnamed vendor holding CSS Profile data is believed linked; no evidence test scores were accessed",
+            "New account creation is disabled with no restore date, right before financial aid deadlines"
+          ],
+          "url": "https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "21 cryptographers form a review group as rumours spread that AI broke encryption",
+          "points": [
+            "The Cryptography Incident Review Group includes Dan Boneh, Matthew Green, Yael Tauman Kalai and Vinod Vaikuntanathan; it will advise on disclosing breaks and planning cryptographic resilience",
+            "Speculation grew after Anthropic engineer Steve Weis shared the site; he says it is independent and not an Anthropic group",
+            "No practical break of RSA or elliptic-curve crypto has been published; Coinbase says it sees no immediate threat",
+            "Vaikuntanathan's advice: test existing systems with frontier models and invest in agile backup cryptography"
+          ],
+          "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+          "update": false
+        },
+        {
+          "headline": "Internal OpenAI document: about 15% of ChatGPT chats seek life advice",
+          "points": [
+            "Nearly half of those conversations involve interpersonal problems, per the document reported by The New York Times",
+            "OpenAI has not published the document; it adds weight to scrutiny of how chatbots handle personal and emotional use"
+          ],
+          "url": "https://aiweekly.co/alerts/nyt-15-of-chatgpt-chats-are-life-advice-half-interpersonal",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "Linux 7.4-rc5 is another big rc driven by AI-found fixes",
+          "points": [
+            "Torvalds says it is mostly small error-path fixes, the kind LLM tools are good at catching; rarely hit in practice but worth fixing",
+            "He pushed back on an oversized late ext4 pull, largely KUnit tests and AI-generated fixes, saying work that size belongs in the merge window",
+            "If the schedule holds, final 7.4 lands in late December"
+          ],
+          "url": "https://lwn.net/Articles/1110302/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "NAB says 30 agentic AI tools are now live across the bank",
+          "points": [
+            "Disclosed in an ASX briefing on 30 November; about 50 AI teams work with partners including Anthropic and AWS",
+            "Financial spreading for business lending dropped from 1 to 2 days to about an hour; credit memo prep is 20% faster against an 80% target",
+            "Enterprise AI platform Ruby is in phased rollout; voice servicing, fraud and financial crime agents are next"
+          ],
+          "url": "https://stockwirex.com/asx-stock-news/financials-fintech/nab-national-australia-bank-ai-strategy-november-2026",
+          "update": false
+        },
+        {
+          "headline": "Australian Retirement Trust pilots AI to QA every contact centre call",
+          "points": [
+            "AI quality assurance analyses all calls rather than a sample; the proof of concept was briefly paused after it surfaced far more issues than expected",
+            "Builds on a move from two on-prem Genesys setups to Genesys Cloud after the QSuper and Sunsuper merger",
+            "ART says only routine requests like USI lookups should be automated; complex or distressing calls stay with people"
+          ],
+          "url": "https://www.itnews.com.au/news/australian-retirement-trust-pilots-ai-for-call-quality-assurance-checks-630524",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Fire Drill: Cryptographers Prepare for an AI Code Break",
+    "why": "Clear account of where the AI encryption rumours came from, what is actually proven, and why deployed crypto is not in imminent danger.",
+    "url": "https://www.implicator.ai/21-prominent-cryptographers-form-incident-review-group-amid/"
+  }
+}
