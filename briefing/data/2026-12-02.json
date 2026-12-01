@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-02",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "OpenAI is struggling to close a scaled-back $20B funding round",
+          "points": [
+            "Per the FT, OpenAI cut its target from $30B at a $1.4T+ valuation to up to $20B at $1.25T, and has extended the investor deadline.",
+            "Investors who back both labs are balking at the gap in losses: about $13.5B last quarter for OpenAI versus $567M for Anthropic.",
+            "OpenAI projects $35B revenue in 2026 and $105B in 2027, with 1.2B weekly users and nearly 100M paying."
+          ],
+          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+          "update": false
+        },
+        {
+          "headline": "AWS re:Invent keynote centres on hard limits for AI agents",
+          "points": [
+            "AWS Greenlight (preview) turns plain-language rules like 'approval before moving money' into deterministic checks enforced outside the agent. Delta and LoanLogics are early users.",
+            "Bedrock Gateway (gated preview) adds per-user dollar caps and routes each request to a cheaper or stronger model by task complexity; AWS claims 40 to 50% lower cost at similar quality.",
+            "Athena gets a DuckDB engine in preview, claimed up to 2x faster and 50% cheaper on 100GB+ jobs, with EMR and Redshift to follow."
+          ],
+          "url": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Anthropic publishes its lattice papers: a real result, but no practical threat",
+          "points": [
+            "Four papers, found with unreleased Claude models, target the maths behind NIST's ML-KEM and ML-DSA. Nothing to do with RSA, despite the Musk-amplified rumour.",
+            "One describes a quantum attack that beats known methods only at key sizes far larger than anyone uses; at real sizes it is much slower than existing attacks.",
+            "The cryptographers' review group called its cost 'galactic' but advised hybrid schemes, the highest security level available, and designs that can swap algorithms quickly.",
+            "Anthropic says it has lowered its long-term confidence in structured lattices. Its shares closed up 15.9% on Monday."
+          ],
+          "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/",
+          "update": true
+        },
+        {
+          "headline": "Amazon releases Ergo, its first open-weight model",
+          "points": [
+            "1.1 trillion parameters, built for long-running agent tasks and already tuned for coding.",
+            "Downloadable for self-hosting via SGLang or vLLM, and served on Bedrock, where AWS claims 400+ tokens/s on Trainium3 and about 2,200 tokens/s in a turbo mode.",
+            "Pitched as a US-made model enterprises can run without sending prompts and data to a third party. No standard benchmark scores published yet."
+          ],
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "GitHub Actions now blocks pull_request_target by default in public repos",
+          "points": [
+            "Enforcement starts 2 December after two brownouts in November. Affected workflows fail unless an Actions event policy explicitly allows the trigger.",
+            "Applies to public repos on Free, Team and Enterprise Cloud. Private and internal repos and GitHub Enterprise Server are unaffected.",
+            "You can allow it per workflow using workflow file targeting in the policy."
+          ],
+          "url": "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2/",
+          "update": false
+        },
+        {
+          "headline": "Cursor is now Grok Build",
+          "points": [
+            "SpaceXSI renamed the editor three and a half months after SpaceX bought it at a $60B valuation. The IDE, sessions and third-party models carry over.",
+            "New tiers run from Free to $200/month. Third-party models like Claude and Gemini now bill at API list price from prepaid credit, and only on the $30 tier and up. Legacy plans keep their terms.",
+            "From 7 December, teams tag @Build instead of @Cursor in Slack, GitHub, Linear and Jira. OpenAI models are no longer offered."
+          ],
+          "url": "https://startupfortune.com/cursor-is-now-grok-build-as-spacex-folds-its-coding-app-into-grok/",
+          "update": false
+        },
+        {
+          "headline": "AWS Project C2 pairs LLMs with automated reasoning to find concurrency bugs",
+          "points": [
+            "Reads code and docs to infer intended behaviour, then tries to prove the code matches; on failure it writes a reproducing test, rates severity and suggests a fix.",
+            "Targets race conditions, thread-safety and TOCTOU bugs. AWS says it found 800+ bugs across 22 popular open-source projects and sent fixes upstream.",
+            "Limited customer access first, by application."
+          ],
+          "url": "https://thenextweb.com/news/aws-project-c2-ai-bug-finder",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Automated decision disclosure rules start 10 December; OAIC issues guidance",
+          "points": [
+            "Private-sector organisations must disclose in their privacy policies when computer systems, including AI, substantially influence decisions that significantly affect individuals.",
+            "The OAIC says organisations stay responsible even with a human in the loop or when the system is third-party software.",
+            "Directly relevant to banks: credit, fraud and hardship decisions are the obvious targets."
+          ],
+          "url": "https://techday.com.au/story/oaic-guidance-and-how-private-sector-organisations-can-prepare",
+          "update": false
+        },
+        {
+          "headline": "AI assistants recommend challenger banks over the Big Four",
+          "points": [
+            "A Third Hemisphere index ran 166 unbranded banking queries across five AI platforms.",
+            "The Big Four hold 72% of household deposits and showed up in 69 to 76% of answers, but scored only 33 to 46 out of 100 on recommendation strength.",
+            "Macquarie, Up, UBank and ING led the recommendations."
+          ],
+          "url": "https://techday.com.au/story/ai-favours-smaller-banks-over-big-four-in-australia",
+          "update": false
+        },
+        {
+          "headline": "Bunnings to start facial recognition in SA stores from February 2027",
+          "points": [
+            "Faces are matched against a watchlist of people linked to violence or organised theft. Victoria is expected from mid-2027, and stores will be named before activation.",
+            "Bunnings cites 8,066 violent or threatening incidents in 2025-26, up 161% on 2021-22.",
+            "Follows February's tribunal ruling that partly overturned the Privacy Commissioner's finding against its 2018 to 2021 trial."
+          ],
+          "url": "https://www.itnews.com.au/news/bunnings-to-deploy-facial-recognition-from-early-2027-630766",
+          "update": false
+        },
+        {
+          "headline": "ATO trials AI search with summaries on its website",
+          "points": [
+            "Phase 1 runs on a beta site until 18 December. Phase 2 moves it onto the main site from 11 January to 12 February 2027, with the old search still available.",
+            "Results include an AI summary; the ATO tells users to check it against official content and not to enter personal details."
+          ],
+          "url": "https://www.itnews.com.au/news/ato-to-trial-ai-smart-search-in-two-phases-630787",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Anthropic's bombshell cryptography breakthrough is kind of fine, actually",
+    "why": "Clear explanation of what the lattice result actually means for post-quantum migration, without the hype.",
+    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+  }
+}
