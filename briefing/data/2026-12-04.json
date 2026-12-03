@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-04",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Nvidia agreed to keep key tech out of the US to win China's approval of Mellanox",
+          "points": [
+            "House China committee chair John Moolenaar says Nvidia general counsel Tim Teter disclosed the condition in a closed-door interview.",
+            "It was part of China clearing the $7B Mellanox purchase in 2020. Which technology, where it had to stay and whether the deal still binds Nvidia are all unknown.",
+            "Nvidia declined to comment. China's regulator has already made a preliminary finding that Nvidia breached the Mellanox conditions, so this adds to pressure from both governments."
+          ],
+          "url": "https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker",
+          "update": false
+        },
+        {
+          "headline": "OpenAI, Anthropic, Google and Cloudflare jointly urge a move to post-quantum crypto",
+          "points": [
+            "The four issued a joint statement asking organisations to adopt post-quantum cryptography as soon as possible, following this week's NSA advisory.",
+            "Cloudflare separately says it will be fully post-quantum in 2027, ahead of the 2029 target it set in April."
+          ],
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Google ships Gemini 4 Live and Gemini 4 Live Translate",
+          "points": [
+            "Gemini 4 Live gives a first response in 0.39 seconds, over 3x faster than the previous model, and can speak up unprompted when the camera or screen changes.",
+            "Live Translate covers 70+ languages and is rolling out in Google Translate on Android and iOS. Translation latency is slightly worse than its predecessor and OpenAI's equivalent.",
+            "Both are in AI Studio and the Gemini Live API with 2,000+ voices. Pricing is unchanged: $3/$12 per million audio tokens for Live, about $0.04 per minute for Translate."
+          ],
+          "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "GitHub puts hard caps on organisation and enterprise size from 5 January",
+          "points": [
+            "Organisations get a soft limit of 25,000 users or teams and a hard limit of 50,000. GHEC enterprises are capped at 500/1,000 organisations and 50,000/100,000 users.",
+            "Existing organisations and resources won't be deleted, but large enterprises need to plan around the caps.",
+            "From 1 January the billing usage report API only returns the last 24 months, so export older data before then."
+          ],
+          "url": "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "AI-agent attack on payment processors exposed 92,774 Australian cards",
+          "points": [
+            "SOCRadar found an exposed attacker server showing three payment processors breached between 17 and 25 November, with 737,793 valid card numbers taken worldwide.",
+            "Australia was third hardest hit behind Spain and the UK, and had the most stolen CVVs of any country (39,093). CommBank had 22,616 affected cards and NAB 19,759, across 92 Australian banks.",
+            "The attacker pointed the open-source Strix pentesting agent at targets with a one-line prompt, at about US$3 per target. Recon, finding flaws and verifying exploits were all automated."
+          ],
+          "url": "https://www.cyberdaily.au/security/14516-carded-more-than-90k-australian-payment-cards-stolen-in-agentic-ai-powered-campaign",
+          "update": false
+        },
+        {
+          "headline": "Victoria gets a dedicated Minister for AI and Innovation",
+          "points": [
+            "Premier Jess Wilson gave Bridget Vallence the new AI and Innovation portfolio, alongside Skills and Training.",
+            "Vallence had earlier pledged to axe the state's venture capital fund, so watch for changes to startup funding in Victoria."
+          ],
+          "url": "https://www.innovationaus.com/victoria-gets-ai-and-innovation-minister-in-wilson-cabinet/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "WireGuard v2 is in early development to add post-quantum crypto",
+          "points": [
+            "Jason Donenfeld confirmed on the mailing list that work has started, citing AI-assisted maths research as a reason to move now.",
+            "No algorithms, spec or timeline yet. He admits keeping WireGuard's current properties with post-quantum primitives won't be easy.",
+            "Until then, his advice is to use the optional 256-bit pre-shared key, or run a post-quantum key exchange inside the tunnel and feed the result in as the PSK."
+          ],
+          "url": "https://linuxiac.com/wireguard-v2-in-the-works-with-post-quantum-cryptography/",
+          "update": false
+        },
+        {
+          "headline": "Tailscale 1.106 turns on post-quantum handshakes by default",
+          "points": [
+            "Peer tunnels now add an ML-KEM-768 key exchange alongside the standard WireGuard handshake, so an attacker would have to break both.",
+            "No config needed, but both ends must run 1.106 or later. Otherwise it falls back to plain WireGuard, so update every node."
+          ],
+          "url": "https://tailscale.com/blog/pqc-key-exchange",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "What to Make of the NSA Advisory",
+    "why": "Go's former security lead on what the post-quantum advisory means in practice for working engineers.",
+    "url": "https://words.filippo.io/nsa-advisory/"
+  }
+}
