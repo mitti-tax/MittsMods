@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-05",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Warren wants Huang referred for perjury after Senate chip hearing",
+          "points": [
+            "Senators questioned Huang for about three hours; he said he believed Megaspeed was not diverting chips to China and that his earlier denials were honest.",
+            "Warren says he demonstrably lied to Congress and will push committee colleagues for a DOJ referral. She is expected to chair the panel when Democrats take over in January.",
+            "Senators from both parties want Nvidia board members called to testify. The DOJ says Nvidia is not under criminal investigation."
+          ],
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "update": true
+        },
+        {
+          "headline": "WSJ: OpenAI revenue stalls about 20% below its Q4 target",
+          "points": [
+            "Annualised revenue was about $50B at the end of November, roughly flat for two months.",
+            "Sources blame a lukewarm reception for GPT-6.2 after the GPT-6 sales surge in September.",
+            "AI hardware stocks fell in Friday premarket: CoreWeave -7.5%, Arm -7.3%, AMD -5.7%, Nvidia -4%."
+          ],
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+          "update": true
+        },
+        {
+          "headline": "Cognition raises over $3B at a $78B valuation",
+          "points": [
+            "Comes three months after its $48B round. Investors include Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir.",
+            "Revenue run rate is now above $1.4B, up from about $900M in September.",
+            "Also launched Devin Bots and Devin Security 2.0; about 20% of Devin sessions are now security work."
+          ],
+          "url": "https://cognition.com/blog/cognition-at-78b",
+          "update": false
+        },
+        {
+          "headline": "DoorDash says attackers used AI tools in a November breach",
+          "points": [
+            "Names, emails, phone numbers and delivery addresses were accessed; some Dasher delivery and referral bonus data too.",
+            "DoorDash says no payment cards, bank details, passwords or ID numbers were taken, and has not said how many users are affected.",
+            "It owns Deliveroo and Wolt, but the disclosure does not say which countries' users were hit."
+          ],
+          "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+          "update": false
+        },
+        {
+          "headline": "Bitcoin drops to a two-year low on post-quantum fears",
+          "points": [
+            "Fell to about $48,000 on Friday after this week's NSA, ONCD and CISA warning that frontier AI models are cracking previously unsolved maths problems.",
+            "Bitcoin relies on signatures that are not quantum-safe. SandboxAQ's Jack Hidary says its window to migrate is shrinking fast."
+          ],
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/04/bitcoin-crash-pqx-quantum-qday/",
+          "update": true
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Alibaba open-sources Qwen4-35B-A3B",
+          "points": [
+            "MoE model with 35B total parameters and about 3B active per token, so it runs locally on laptops.",
+            "Native context above 1M tokens, takes text, image and video input, and has four reasoning effort levels plus off.",
+            "Apache 2.0, with day-one support in llama.cpp, Ollama, MLX, vLLM and SGLang."
+          ],
+          "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "TypeScript 7.1 RC is out, stable due in about two weeks",
+          "points": [
+            "Microsoft's benchmarks show 1.2x to 2.2x faster builds and 26% to 49% less memory.",
+            "Adds --target es2026, source phase imports (import source), and content mappers so Vue, Svelte and Astro files can plug into the compiler.",
+            "Experimental WebAssembly build runs in browsers and WASI. Breaking change: stricter checks on distributive type parameters."
+          ],
+          "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+          "update": false
+        },
+        {
+          "headline": "Chrome will distrust P-256 CA keys from 15 March 2027",
+          "points": [
+            "Any certificate chain with an ECDSA P-256 CA key, including intermediates, will get a full-page warning. Google Trust Services' common WE1 intermediate is one.",
+            "A site's own P-256 leaf key does not trigger it on its own; check the whole chain and reissue from a CA without P-256 keys.",
+            "Google cites growing post-quantum urgency and says there is no known practical attack on P-256."
+          ],
+          "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Woodside puts numbers on its AI maintenance agents",
+          "points": [
+            "Maint Assist and Maint Intel run on Amazon Bedrock AgentCore and plug into SAP; Maint Intel is live on the Angel platform on the North West Shelf.",
+            "Targeting US$7.5M a year in tool time savings and about US$50M over the asset lifecycle.",
+            "Projects a 15% year-on-year cut in maintenance hours for five years."
+          ],
+          "url": "https://www.itnews.com.au/news/woodside-energy-reveals-financial-roi-for-its-ai-optimised-maintenance-630773",
+          "update": false
+        },
+        {
+          "headline": "Pay.com.au raises $21M at a $1.3B valuation",
+          "points": [
+            "The fintech lets businesses pay bills and tax by card and keep the rewards points.",
+            "The round came from unnamed private investors; the AFR first reported it at $20M."
+          ],
+          "url": "https://www.smartcompany.com.au/startupsmart/five-anz-startups-raised-232-7-million-this-week/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "21-year-old Linux netfilter bug lets IPv6 traffic slip past firewall rules",
+          "points": [
+            "CVE-2026-139281: crafted IPv6 fragments overflow an offset during reassembly, so conntrack logs the wrong port (e.g. UDP 53 while the payload hits 9999).",
+            "Present since kernel 2.6.15. Red Hat rates it 9.1, Ubuntu 6.9. Found by ANSSI's Jérémy Jean.",
+            "Fixed in 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1 among others. Until patched, disable IPv6 on boxes that don't need it."
+          ],
+          "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "A u8 Held the Offset: How an IPv6 Fragment Field Split the Firewall's Tuple from the Kernel's Delivery",
+    "why": "Walks through the netfilter bug line by line, the one-type fix, and why the severity ratings disagree.",
+    "url": "https://dev.to/dohyeontech/a-u8-held-the-offset-how-an-ipv6-fragment-field-split-the-firewalls-tuple-from-the-kernels-12ne"
+  }
+}
