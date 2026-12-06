@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-07",
+  "slow_day": true,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "OpenAI and Anthropic confirm their own unreleased models found the crypto weaknesses",
+          "points": [
+            "In a joint statement on 5 December (US time), both said researchers testing unreleased models separately found weaknesses in some widely used cryptography. They say the flaws sit in the underlying maths and have always been there, but are not an immediate public threat.",
+            "They will not name the affected algorithms or share methods or timelines, and access to the findings is restricted. This is separate from Anthropic's 1 December lattice papers.",
+            "Both will move their own systems to post-quantum crypto in the first half of 2027, critical systems first.",
+            "Mozilla says at least one widely deployed system may now be within reach of well-resourced state attackers. About 52% of Firefox TLS handshakes already use hybrid post-quantum key exchange."
+          ],
+          "url": "https://www.notebookcheck.net/OpenAI-and-Anthropic-confirm-AI-found-flaws-in-internet-encryption.1469898.0.html",
+          "update": true
+        },
+        {
+          "headline": "YouTube stops paying subscription royalties on fully AI-generated music",
+          "points": [
+            "Fully AI-made tracks are being removed from YouTube's music subscription payout pool. Ad revenue is not affected.",
+            "A new voice likeness tool lets participating artists find AI tracks that imitate their singing voice and choose whether to have them taken down.",
+            "Recommendations will favour human-made music, and songs where AI played a major part now get a label on YouTube and YouTube Music."
+          ],
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "DeepSeek publishes a safety policy that can keep its top models closed",
+          "points": [
+            "Future models are sorted into three tiers. Models weaker than the best open-weight releases ship freely, mid-tier models need extra safeguards and ethics committee approval, and frontier-level models stay off download pages unless reviewers find a clear safety margin.",
+            "The four risk areas it tests are large-scale cyberattacks, chemical and biological harm, mass manipulation and loss of human control.",
+            "Each open-weight model will be tested with its website and API safety filters switched off. SCMP calls it the first formal framework of this kind from a Chinese lab."
+          ],
+          "url": "https://www.androidheadlines.com/2026/12/deepseek-open-weight-ai-safety-policy-restrictions.html",
+          "update": false
+        },
+        {
+          "headline": "Amazon releases Chronos-3, a time series forecaster you can steer with text",
+          "points": [
+            "It comes in five sizes from 25M to 1.5B parameters under Apache 2.0, with a 32K context (up from 8K in Chronos-2).",
+            "You can add text descriptions of upcoming events, such as a promotion or holiday, to shape the forecast. It can also forecast the sum, max or min across a horizon, and outputs 103 quantile levels instead of 21.",
+            "Amazon's own benchmarks put even the smallest model ahead of Chronos-2. Fine-tuning support is listed as coming soon."
+          ],
+          "url": "https://huggingface.co/amazon/chronos-3",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "Critical Azure API Management flaw is being exploited to steal API secrets",
+          "points": [
+            "CVE-2026-139934 is rated CVSS 9.8. It lets an unauthenticated remote attacker run admin operations on APIM Classic instances, including reading and managing stored secrets.",
+            "CISA added it to its exploited vulnerabilities list on 4 December and gave US federal agencies until 7 December to deal with it.",
+            "Because APIM is a managed service, the fix is Microsoft's job. Teams on Classic tiers should still check their logs and rotate any keys or secrets that APIM held."
+          ],
+          "url": "https://bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials",
+          "update": false
+        },
+        {
+          "headline": "Google brings Antigravity agents to Eclipse",
+          "points": [
+            "A new Eclipse Marketplace extension adds a Gemini-powered agent panel with implementation plans and background subagents.",
+            "Agent edits show up in Eclipse's Compare editor, where you can accept or reject them inline and undo in one step. Typing @terminal in the chat sends it recent build output and errors.",
+            "You sign in with a personal Google account, or a business account if you want to link a Google Cloud project."
+          ],
+          "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "December ISM update sets patch deadlines in hours, not weeks",
+          "points": [
+            "Actively exploited flaws need a temporary mitigation within 1 hour and a permanent fix within 24 hours. Internet-facing systems with a working exploit get 4 hours to mitigate.",
+            "Vulnerability scans must run daily against internet-facing and high-risk systems and weekly against everything else. Asset discovery goes from fortnightly to daily, and automated attack-path analysis must run daily.",
+            "New AI controls: contracts must list the AI models and versions a provider uses and how much notice it gives before changing them, and AI tools must be set so organisational data is not used for training."
+          ],
+          "url": "https://www.cyber.gov.au/sites/default/files/2026-11/ISM%20December%202026%20changes%20%28December%202026%29.pdf",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "The great cryptography crisis of 2026: what's happening and what should you do about it",
+    "why": "A long explainer that goes from how TLS works to a 30 to 90 day post-quantum migration checklist for enterprises, useful context before you start at a bank.",
+    "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it"
+  }
+}
