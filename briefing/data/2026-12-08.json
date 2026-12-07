@@ -1,0 +1,49 @@
+{"date": "2026-12-08", "slow_day": false, "sections": [
+{"name": "Industry", "stories": [
+{"headline": "Cyberattack shuts down all 15 LG Energy Solution battery plants", "points": [
+"Suspected ransomware detected early on 6 December forced a halt across plants in South Korea, the US, China, Poland and Canada. The attacker hasn't been identified; LG CNS and KISA are investigating.",
+"Seven North American plants restarted on Monday afternoon. Eight, including Ochang in Korea, Windsor in Canada and Wroclaw in Poland, have no restart date yet.",
+"LGES supplies Tesla and GM. Analysts expect car battery stockpiles to soften the impact, with energy storage sales hit sooner. Shares fell as much as 5.5% in Seoul."
+], "url": "https://en.sedaily.com/economy/2026/12/07/lg-energy-solution-halts-all-15-plants-after-cyberattack", "update": false},
+{"headline": "Nvidia shares drop 14% in two days as an investor sues the board over Huang's return", "points": [
+"NVDA fell about 6.5% on Monday to around $130, after a 7.8% drop on Friday. It now sits roughly 46% below its October peak.",
+"Investor Rob Jennis filed a derivative suit in the Delaware Court of Chancery. It claims directors breached their duties by reinstating Huang before the independent investigation finished, and that at least half of the 11 directors aren't independent from him.",
+"The extended deadline for the delayed quarterly filing is Wednesday 9 December (US time). Huang faces a classified House Intelligence Committee hearing on Thursday."
+], "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-secret-china-190209269.html", "update": true},
+{"headline": "Nvidia, Microsoft, OpenAI and Notion form a group to make agents share data", "points": [
+"Bloomberg reports the goal is letting data and context move between AI agents from different vendors, which mostly work in silos today.",
+"Members commit to supporting existing standards such as Anthropic's MCP and Google's A2A, but neither Anthropic nor Google has joined.",
+"Other companies have been invited by letter, and software makers can get compatibility through an API without joining."
+], "url": "https://ca.finance.yahoo.com/news/nvidia-openai-microsoft-form-consortium-173107909.html", "update": false},
+{"headline": "US stocks now trade 23 hours a day", "points": [
+"Nasdaq and NYSE Arca now run an overnight session from 9pm to 4am ET, Sunday to Thursday, with 8pm to 9pm kept for maintenance. That's 10am to 5pm in Perth.",
+"The 9:30am to 4pm core session is unchanged. Overnight volume was under 1% of a normal day as of August, though it was up 359% on a year earlier.",
+"Overnight liquidity will be thinner, so expect wider spreads and sharper price moves."
+], "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec", "update": false}
+]},
+{"name": "AI/ML", "stories": [
+{"headline": "ARC Prize 2026 pays out its first ARC-AGI-2 grand prize", "points": [
+"Four teams scored above 85% on the private ARC-AGI-2 set while staying within the competition's compute limits.",
+"Yi-Chia Chen topped ARC-AGI-2 with 91.25%. Tufa Labs led the harder ARC-AGI-3 with 72.56%.",
+"Nobody has claimed the $700,000 ARC-AGI-3 grand prize yet."
+], "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis", "update": false},
+{"headline": "OpenEuroLLM releases Prelude 9B with its weights, data, code and logs all public", "points": [
+"It's a dense, text-only 9B base model trained on about 10 trillion tokens in 35 languages, using 1,024 GPUs on Italy's Leonardo supercomputer.",
+"The weights, training data, code, checkpoints and W&B logs are all Apache 2.0, so the whole training run can be reproduced.",
+"It ranks among the strongest open models on multilingual benchmarks like Belebele and Global MMLU, and is roughly level with similar fully open models in English. An instruct version is due in a few weeks."
+], "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/", "update": false}
+]},
+{"name": "Australia & fintech", "stories": [
+{"headline": "CommBank moves 60% of its card accounts to a new cloud processing platform", "points": [
+"More than 11 million debit card accounts now run on the new platform, which is built on HPS PowerCARD and handles about 25 million card payments a day.",
+"Other card types will start migrating in early 2027.",
+"CBA says its engineers use generative AI to write, review and test code. Average time from code change to production fell from 21 days in 2025 to 10 days in 2026, and releases went from 37 to 64 a month."
+], "url": "https://www.commbank.com.au/articles/newsroom/2026/12/CommBank_overhauls_card_payment_technology.html", "update": false},
+{"headline": "Meta says Australia's under-16 ban has blocked 1.5 million accounts", "points": [
+"Meta counts about 1.5 million Facebook and Instagram accounts belonging to under-16s blocked since the ban started in December 2025.",
+"Meta credits AI age detection and blocks on re-registering, but the regulator found most teens are still using social media anyway.",
+"Reddit's High Court challenge to the law hasn't been decided yet."
+], "url": "https://www.itnews.com.au/news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-630916", "update": false}
+]}
+],
+"read": {"title": "On the persistence of lachrymatory lupines in cryptography", "why": "Peter Gutmann argues that last week's crypto scares were overblown, and that the bigger risk is regulators forcing rushed migrations.", "url": "https://www.itnews.com.au/news/on-the-persistence-of-lachrymatory-lupines-in-cryptography-630909"}}
