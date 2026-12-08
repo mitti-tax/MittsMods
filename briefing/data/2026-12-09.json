@@ -1,0 +1,47 @@
+{"date": "2026-12-09", "slow_day": false, "sections": [
+{"name": "Industry", "stories": [
+{"headline": "Microsoft ships its biggest Patch Tuesday ever, with two exploited zero-days", "points": [
+"December's release fixes 1,541 flaws by BleepingComputer's count, 105 of them critical. A large share are Linux kernel fixes shipped under Azure Linux (Mariner).",
+"Exploited: an Exchange Server spoofing bug (CVE-2026-145693) that hits Outlook on the web users through a crafted email. The Azure API Management flaw fixed on 19 November is also listed, and Microsoft says exposed secrets still need rotating.",
+"Publicly disclosed: an Entra Connect bug (CVE-2026-20961) that allows full cloud tenant takeover, and a Narrator lock-screen bypass for anyone with physical access.",
+"Also critical: a .NET Framework remote code execution bug (CVE-2026-142748). Microsoft credits AI tooling for finding much of the batch."],
+"url": "https://bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days", "update": false},
+{"headline": "Tesla and SpaceX call off their merger", "points": [
+"Tesla's filing says the two special committees could not agree on terms, valuation among them. Tesla's committee has been dissolved and its advisers let go.",
+"The deal would have valued the combined company at roughly US$3.3 to 3.6 trillion, according to the FT.",
+"Tesla shares fell about 11.5% on Monday, while SpaceX, public since June, edged up."],
+"url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/", "update": false},
+{"headline": "DOJ indictment ties Megaspeed to alleged Nvidia chip diversion to China", "points": [
+"An updated indictment unsealed Tuesday alleges Shuwei Shao worked for Singapore-based Megaspeed to divert Nvidia AI chips to China.",
+"It extends the March case against Super Micro co-founder Wally Liaw. A Super Micro contractor charged then has pleaded guilty.",
+"This contradicts Jensen Huang's testimony to Congress last week that he believed Megaspeed had not diverted chips. Separately, the NYT reports Megaspeed executives were in contact with China's main spy agency."],
+"url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj", "update": false},
+{"headline": "Attacker escaped containers on a Korean GPU cloud through an Nvidia driver flaw", "points": [
+"NHN Cloud says the intrusion began on 29 November in pre-production containers at its Gwangju AI data centre. The attacker used an Nvidia GPU driver bug to get from the containers to the hypervisor.",
+"Some customer instances on the compromised host talked to outside IPs. NHN has isolated those nodes, revoked leaked credentials and reported to KISA. Whether personal data leaked is not yet confirmed.",
+"This is a real-world example of GPU passthrough breaking tenant isolation, a risk for anyone running shared GPU clusters."],
+"url": "https://www.mt.co.kr/en/tech/2026/12/07/2026120708343543767", "update": false},
+{"headline": "Binance moves US$15B of bitcoin to new addresses over quantum risk", "points": [
+"Binance moved about 340,526 BTC into new SegWit addresses so their public keys are no longer exposed on-chain.",
+"It also pledged at least US$10M to post-quantum security research.",
+"Standard Chartered cut its 2026 bitcoin target to US$60,000, down from US$100,000."],
+"url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html", "update": false}]},
+{"name": "AI/ML", "stories": [
+{"headline": "Cohere open-sources Transcribe 2 plus a 450M Nano model", "points": [
+"Transcribe 2 (2B parameters) and Nano (450M) are on Hugging Face under Apache 2.0 and cover 14 languages.",
+"Cohere reports a 4.39% word error rate for Transcribe 2 across seven English benchmarks.",
+"Nano is small enough to run locally on a laptop, which makes it an option for self-hosted speech-to-text."],
+"url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/", "update": false}]},
+{"name": "Australia & fintech", "stories": [
+{"headline": "Australia Post breach exposes data of 5 million customers", "points": [
+"Customer data taken was limited to names, addresses and emails, according to Australia Post.",
+"Current and former staff are also affected. Their employment details were exposed, in some cases including salary and super fund name.",
+"The intrusion happened late last week, and Australia Post says it is now contained. It has not said which systems were hit."],
+"url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284", "update": false},
+{"headline": "Woolworths takes its websites and Everyday Rewards offline after a second incident", "points": [
+"On Tuesday Woolworths found further unauthorised activity by attackers and shut down its Australian and New Zealand sites, Everyday Rewards, and online ordering for BWS, Dan Murphy's and Big W.",
+"Stores are still open, but staff report disruption to stock management and back-end systems. Woolworths has not said when services will return.",
+"The ASD and the National Office of Cyber Security are involved. Shares closed down 2.5%."],
+"url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406", "update": true}]}
+],
+"read": {"title": "The bitter lesson for agent memory", "why": "Argues that hand-built memory systems for agents will be overtaken by general methods, and it applies to anyone building agent tooling.", "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"}}
