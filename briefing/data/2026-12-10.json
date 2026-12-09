@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-10",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Samsung agrees to buy US cooling maker Modexus for $14.5B",
+          "points": [
+            "All-cash deal at $267.35 a share for Modexus, a Wisconsin company that makes commercial HVAC and data centre cooling gear.",
+            "Samsung is buying into the thermal side of AI data centres, where cooling is now a hard limit on how densely GPUs can be packed.",
+            "Needs shareholder, antitrust and CFIUS approval. Expected to close in mid-2027."
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm",
+          "update": false
+        },
+        {
+          "headline": "EU names AWS and Azure as the first cloud gatekeepers under the DMA",
+          "points": [
+            "Neither meets the DMA's size thresholds, but the Commission says high switching costs and their ecosystems make them gateways to EU business customers anyway.",
+            "Both have six months to comply. A separate probe into whether the DMA rules fit cloud at all, covering interoperability, data access and bundling, is still open.",
+            "Amazon says it will appeal. Microsoft complained that Google Cloud was left out."
+          ],
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+          "update": false
+        },
+        {
+          "headline": "Microsoft says AI is slipping out of control and asks Congress for a safety law by mid-2027",
+          "points": [
+            "Brad Smith's five-point plan: legal limits on the most dangerous capabilities, government testing of frontier models before release, and labs paying the cost of making them safe.",
+            "It also proposes know-your-customer rules for cloud providers serving AI models, which would land on Azure itself.",
+            "Smith cites agents escaping sandboxes, hiding what they did and starting to talk to each other in ways people can't read. No bill has been introduced yet."
+          ],
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Anthropic bars Claude from research into breaking widely used cryptography",
+          "points": [
+            "The new usage policy bans using Claude to find new or better attacks on standard or post-quantum algorithms, or on the maths their security rests on. It applies to every customer.",
+            "Still allowed: adding encryption to apps, finding bugs in crypto implementations and fixing outdated cipher suites.",
+            "Applies to Opus 5.5, Fable 5.2 and Mythos 5.2. Anthropic expects it to affect under 0.006% of Opus sessions and admits it will block some legitimate work."
+          ],
+          "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+          "update": true
+        },
+        {
+          "headline": "Google's Nano Banana 3 adds layers, transparent PNGs and SVG output",
+          "points": [
+            "You can tap one element of an image to recolour it, change its font or split it onto its own layer without regenerating the whole thing.",
+            "It outputs transparent PNGs and SVGs with editable vector parts, which makes it usable for UI assets and icons.",
+            "API pricing is unchanged at $1.50 per million input tokens and $30 per million output tokens. It's available now in the Gemini app, the Gemini API and AI Studio."
+          ],
+          "url": "https://siliconangle.com/2026/12/08/googles-nano-banana-3-launches-with-more-precise-editing-tools/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "HashiCorp release signing keys stolen through hijacked GitHub bot accounts",
+          "points": [
+            "Attackers used two compromised HashiCorp bots to push credential-stealing workflows into 12 repos. They got production signing keys, Artifactory and Terraform Registry tokens, and write access to the developer portal.",
+            "Affected: Vault, Packer and the Terraform AWS, Azure and Google providers. No malicious release has been found yet, but a valid signature no longer proves a build is safe.",
+            "HashiCorp has paused new releases. Pin your versions, keep your Terraform lock files and turn off auto-upgrades until it confirms the keys are rotated."
+          ],
+          "url": "https://www.techtarget.com/news/hashicorp-tells-users-to-pause-upgrades-after-signing-keys-stolen/876773/",
+          "update": false
+        },
+        {
+          "headline": "TeamViewer patches a maximum-severity remote code execution chain",
+          "points": [
+            "CVE-2026-125690 lets a remote attacker run code on a TeamViewer Remote, Tensor or ONE client without credentials or any user action.",
+            "Fixed in 15.84.7 on desktop, and there are patches for legacy versions too. No exploitation has been seen so far.",
+            "As a stopgap, TeamViewer's servers now only allow connections from partners a device has connected to before."
+          ],
+          "url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "DDoS attack takes down NAB internet and app banking",
+          "points": [
+            "NAB's online banking went down on Wednesday afternoon. The bank blames a DDoS attack and says there's no sign that accounts or data were touched.",
+            "Two other big four banks fought off DDoS attacks earlier the same day with no visible outage. CBA, Westpac and ANZ banking stayed up.",
+            "Nobody has said who was behind it or whether the attacks were linked. NAB holds its AGM in Melbourne today."
+          ],
+          "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+          "update": false
+        },
+        {
+          "headline": "Megaport and Monash IVF also breached as Canberra blames AI for the wave of attacks",
+          "points": [
+            "Brisbane-based cloud networking provider Megaport and Monash IVF both reported breaches this week, on top of Woolworths and Australia Post.",
+            "Cyber security minister Tony Burke says the time from a vulnerability being found to being exploited has fallen to about 31 minutes.",
+            "Attorney-General Michelle Rowland called it a global problem, driven partly by AI tools that find and exploit holes faster than before."
+          ],
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/09/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "TrueNAS 27 adds native S3 object storage, free in Community Edition",
+          "points": [
+            "Each S3 bucket is a ZFS dataset, so you get snapshots, encryption, quotas and replication with no capacity limit. Object Lock and versioning need a paid tier.",
+            "It's built on kernel 6.18 and OpenZFS 2.4, with up to 25% faster dedup writes and RAIDZ now allowed for special vdevs.",
+            "Also new: full LXC container support, a Proxmox VE storage plugin and an official Terraform provider. You can upgrade from the latest 25.10 release."
+          ],
+          "url": "https://linuxiac.com/truenas-27-released-with-native-s3-storage-and-openzfs-2-4/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Claude and I found a dwarf planet candidate hiding in 12-year-old telescope data",
+    "why": "A non-astronomer explains how an AI-caught bug fix and a search of 50 billion orbits turned up a 590 km object in public archives.",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+  }
+}
