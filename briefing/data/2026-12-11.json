@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Nvidia files its late 10-Q, cuts Huang's pay to $1, and Huang faces House Intelligence",
+          "points": [
+            "The quarterly report landed on 9 December (US time), inside the extended deadline. The risk factors section grew to about 14 pages, up from 6, and Nvidia says it can't estimate possible losses from the probes or its review of advanced chip shipments to Taiwan.",
+            "China-headquartered customers brought in $11.05B, nearly 4x a year ago. Hopper data center sales to China were $2.4B, and Nvidia took a $400M charge on excess H200 inventory.",
+            "Huang forfeits about $189M in unvested stock, takes a $1 salary and waives cash bonuses through fiscal 2028.",
+            "In the closed hearing he said he accepts responsibility, and proposed that Nvidia keep ownership of chips after sale and make cloud partners disclose end users. The Senate Intelligence Committee plans to question him next year."
+          ],
+          "url": "https://www.trendforce.com/news/2026/12/10/news-nvidias-delayed-10-q-h200-china-shipments-halted-successor-licenses-not-being-pursued-key-takeaways/",
+          "update": true
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Google's Gemini agent goes global in Workspace, with 'minis' that get their own accounts",
+          "points": [
+            "The Gemini agent is now open to organisations of any size, two months after early access. It runs in the cloud and works across web, mobile, CLI, Workspace and Slack, with connectors for BigQuery, Jira and Salesforce.",
+            "Team minis are task-specific agents with their own Workspace account and email address. They start with no access to private data and need human approval for sensitive actions.",
+            "Admins can choose Claude Opus 5.5 or Sonnet 5.5 as the model, with OpenAI models due in preview next week. Meta answered the same day by bringing its Muse agent to Messenger and Facebook."
+          ],
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "update": false
+        },
+        {
+          "headline": "Exa raises $500M at a $7B valuation for search built for AI agents",
+          "points": [
+            "That is roughly a 3x valuation jump from its $250M round seven months ago.",
+            "Exa sells search to agents rather than people, covering sources like financial filings and live flight and transport data. Investors are betting agent traffic becomes a bigger search market than human queries."
+          ],
+          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "NemesIIS: the .NET Framework RCE from Patch Tuesday was exploited within hours",
+          "points": [
+            "CVE-2026-142748 (CVSS 9.8) is a logic bug in ASP.NET runtime compilation. One unauthenticated HTTP request gets code execution as the web app. A fresh Windows install with IIS and the default site is vulnerable.",
+            "ASP.NET Core and .NET 5+ are not affected. Exchange gives unauthenticated RCE; SharePoint needs an account that can edit content.",
+            "Patches need a server restart to take effect. Microsoft has interim Azure WAF rules for anyone who can't restart yet.",
+            "Searchlight Cyber found it using Codex and OpenAI's Daybreak model. ASD says it is being used against Australian organisations now."
+          ],
+          "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+          "update": true
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "APRA, ASIC and ASD call in banks, super funds and insurers, and set post-quantum deadlines",
+          "points": [
+            "Hundreds of financial firms joined an emergency video briefing on 10 December. ASIC's message was to act now.",
+            "APRA named post-quantum cryptography and frontier AI as supervisory priorities, with targeted reviews coming across banking, insurance and super.",
+            "ASD wants a refined post-quantum transition plan by end of 2026, rollout on critical systems by 2028, and RSA-style asymmetric crypto retired by 2030.",
+            "The RBA is reviewing payments system cryptography and may step in if the industry moves too slowly. Expect this to be live work at every bank tech team in 2027."
+          ],
+          "url": "https://www.insurancebusinessmag.com/au/news/cyber/aussie-insurers-called-in-for-emergency-cyber-briefing-from-regulators-600585.aspx",
+          "update": false
+        },
+        {
+          "headline": "Bunnings, Crown and Boost Juice join the breach list as Woolworths stays offline",
+          "points": [
+            "New disclosures: Wesfarmers/Bunnings (70,000+ customer and supplier records), Crown (about 10,000 guests), Boost Juice (about 15,000 via a loyalty provider), and 4WD Supacentre (card details possibly skimmed 30 Nov to 9 Dec).",
+            "Woolworths and BIG W sites and apps are still down with no restore date, and all online orders are being refunded. Monash IVF's attackers have set a Sunday deadline to leak 18,000+ patient records.",
+            "Two other big-four banks fought off DDoS attacks on 9 December. Albanese says there is no sign of state involvement so far and will meet AI CEOs at the G20 on Sunday."
+          ],
+          "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+          "update": true
+        },
+        {
+          "headline": "TikTok gets the first fine under the under-16 social media ban",
+          "points": [
+            "eSafety issued a A$364,000 infringement notice, the maximum, for allegedly failing to hand over documents in its investigation.",
+            "Meta, Snapchat, TikTok and YouTube are all being investigated over whether they take reasonable steps to keep under-16s off. eSafety is worried about kids recreating accounts and weak age checks.",
+            "Digital duty of care laws arrive in 12 months, with penalties up to 5% of global turnover."
+          ],
+          "url": "https://www.abc.net.au/news/2026-12-09/tiktok-fined-for-failing-to-comply-under-social-media-crackdown/107481112",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "KDE Gear 26.12 adds Miller columns to Dolphin and Git forge integration to Kate",
+          "points": [
+            "Dolphin gets Miller column navigation, pinned tabs, and tabs you can detach into their own windows.",
+            "Kate redesigns its Git change markers, adds an SFTP deploy plugin, and integrates with GitHub, GitLab and Forgejo.",
+            "Kdenlive adds project file locking and relative media paths, so projects move cleanly between machines."
+          ],
+          "url": "https://linuxiac.com/kde-gear-26-12-app-suite-debuts-with-major-file-management-improvements/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Anthropic: how pretraining data feeds model misalignment",
+    "why": "Anthropic shows that filtering about 3% of pretraining tokens cut spontaneous misalignment in research models with no hit to coding, and where it didn't help.",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+  }
+}
