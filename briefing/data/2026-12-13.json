@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-13",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "AI-driven attacks on US unemployment systems spread, and Maryland declares a cyber state of emergency",
+          "points": [
+            "At least 17 states had unemployment insurance portals hit, and the New York Times now counts more than two dozen. Each state uses a different vendor, so the attack looks different in each.",
+            "Maryland's BEACON portal has been offline since Tuesday with no restore date. It is the state's first emergency declaration for a cyber incident, and a National Guard cyber unit has been activated.",
+            "About 90% of active claimants recertified before the shutdown. How much data was taken, possibly including bank details, is still unknown."
+          ],
+          "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+          "update": false
+        },
+        {
+          "headline": "Trump signs a memo telling federal agencies to use AI for cyber defence wherever possible",
+          "points": [
+            "Agencies must inventory their systems, cut unnecessary internet exposure and replace outdated systems, using AI where they can.",
+            "The National Security Council gets 30 days to tighten federal incident reporting and information sharing with industry. Reporting stays voluntary.",
+            "The White House will work with frontier AI and security companies on compute and models for cyber work, and may use grant money to push states toward basic security practices."
+          ],
+          "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+          "update": false
+        },
+        {
+          "headline": "Ryanair says 500,000 passengers were exposed through a breach at its payment provider",
+          "points": [
+            "Attackers got into the database of APEXX, the payment orchestration firm that routes Ryanair card payments, around 3 December.",
+            "Names, contact details and booking references were taken. Ryanair says no card data was involved.",
+            "Ryanair has stopped sending payments through APEXX and disabled online name, date and route changes on affected bookings. Expect targeted phishing that quotes real booking codes."
+          ],
+          "url": "https://www.irishtimes.com/business/2026/12/11/personal-details-of-half-a-million-ryanair-passengers-compromised-in-data-breach/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "OpenAI ships GPT-6.3 Astra a month after GPT-6.2 flopped",
+          "points": [
+            "Plus, Pro and Business users get 3x the GPT-6.2 usage limits at the same price. API pricing is unchanged at $8 input and $40 output per million tokens.",
+            "It is OpenAI's first model to take audio and video directly. A new persistent mode lets it work on one task for hours, sometimes more than a day.",
+            "OpenAI claims it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at a tenth of Fable's cost per task. It keeps the Critical cyber risk rating.",
+            "Same day, the WSJ reported OpenAI's business product came in 42% under its quarterly sales goal, which it ties to the 6.2 launch."
+          ],
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+          "update": false
+        },
+        {
+          "headline": "OpenAI registers its first mainland China company, for hardware supply chain work",
+          "points": [
+            "Aolian (Shanghai) Supply Chain Management was registered in the Shanghai free trade zone on 12 October with 500,000 yuan of capital.",
+            "Its scope covers procurement, industrial design, import and export and hardware wholesale. It is linked to the consumer device OpenAI is building with Jony Ive's io.",
+            "ChatGPT is still not offered in China, and nothing in the filing suggests that will change."
+          ],
+          "url": "https://thenextweb.com/news/openai-first-mainland-china-subsidiary",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "GitHub says its May breach hit 4,300 internal repos and exposed some enterprise customer data",
+          "points": [
+            "That is up from the 3,800 repos GitHub reported in May. The attackers also ran unauthorised Actions workflows in 11 internal repos to pull secrets, and searched internal APIs and Slack for credentials.",
+            "Code in customer repos was not accessed. However, some internal repos held enterprise customer account setup, support and configuration details, sometimes with names and business contacts. Affected customers were notified on 11 December.",
+            "The entry point was a GitHub CLI OAuth token stolen from an employee laptop through the malicious Nx Console VS Code extension, part of the TanStack npm supply chain attack."
+          ],
+          "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+          "update": false
+        },
+        {
+          "headline": "RISC-V becomes the first instruction set ratified as an ISO/IEC standard",
+          "points": [
+            "ISO/IEC JTC 1 approved the unprivileged and privileged ISA manuals 100%, with no comments. They will be published as ISO/IEC 26791-1 and 26791-2.",
+            "Government and regulated buyers can now specify RISC-V in tenders, and long-lifecycle industries like automotive and medical get a formal baseline that separates compliant chips from forks.",
+            "The specs stay free to download."
+          ],
+          "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Virgin Australia joins the breach list as Albanese takes the cyber crisis to the G20",
+          "points": [
+            "Names, work emails and job titles of current and former Virgin Australia staff and contractors were accessed. The airline says flight operations and its own systems are unaffected.",
+            "The wave is global. The Czech interior ministry attack disrupted police, fire, passport and licence systems, and Hargreaves Lansdown, Deloitte US payroll and Nestle have also confirmed breaches.",
+            "Albanese is at the G20 in Miami and is scheduled to meet Anthropic and OpenAI, with cyber security expected to be a main topic."
+          ],
+          "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Make Me a Million-Bench: three frontier models each ran five real businesses, and all 15 lost money",
+    "why": "A grounded look at where autonomous agents break when they have real money, real customers and no human to bail them out.",
+    "url": "https://andonlabs.com/evals/mmm-bench"
+  }
+}
