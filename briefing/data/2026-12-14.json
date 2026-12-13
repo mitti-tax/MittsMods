@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-14",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Social Security cuts its links to state unemployment systems as the attacks drag on",
+          "points": [
+            "The SSA has temporarily suspended its data connections to state unemployment insurance systems so a breach cannot spread into its own. It will restore states once they are confirmed secure, with no timeline given.",
+            "Kansas, Maryland, Missouri and Texas were still offline as of Saturday afternoon. New Jersey and Wisconsin are back in service.",
+            "A federal criminal investigation is now open. The attacks started on 4 December and have also reached some state payment systems and health insurance exchanges."
+          ],
+          "url": "https://abc7chicago.com/post/ai-cyberattack-news-today-social-security-administration-cuts-off-computer-connections-states-amid-cyberattacks/20157989/",
+          "update": true
+        },
+        {
+          "headline": "Researcher exposes passport and visa systems in six countries, and Nigeria confirms a breach",
+          "points": [
+            "Eaton Zveare told Black Hat Europe he got into immigration systems in Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka and Ghana. Some data needed no login, and he says outsiders could have approved or rejected visas and viewed watchlists.",
+            "The exposed data includes about 2.47 million Nigerian domestic passport applications, over 1.3 million Ethiopian e-visa applications and about 1.5 million Ghanaian visa applications. Redacted passports of Sam Altman, Bill Gates and Prince Harry were published as proof.",
+            "Nigeria calls it a 2025 attack during contractor maintenance. The UK and Sri Lanka are investigating. Zveare says the flaws are fixed, but nobody knows whether others got in first."
+          ],
+          "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Former Anthropic and OpenAI safety staff join a lobby group to push for limits on frontier AI",
+          "points": [
+            "Gavin Weinberg, who resigned from Anthropic, and Jasmine Wang, one of three safety researchers OpenAI dismissed, have joined the policy nonprofit Encode to help lawmakers draft legislation.",
+            "They back California's SB 27, the Keeping Human Control of AI Act, which would let the state regulate frontier AI, including compute used for recursive self-improvement.",
+            "Weinberg says Claude's share of Anthropic's own AI R&D work went from under 1% in February to more than a quarter by August. OpenAI says Wang's dismissal was for policy violations, not retaliation."
+          ],
+          "url": "https://www.digitaltrends.com/computing/ex-openai-and-anthropic-researchers-join-forces-to-push-for-stricter-ai-regulation/",
+          "update": false
+        },
+        {
+          "headline": "Google reportedly pauses work with data labelling startup Mercor",
+          "points": [
+            "Google is one of Mercor's biggest customers. Sources told Forbes the pause is not about Mercor's China business, and Google declined to comment.",
+            "It follows claims from rival Micro1 and an anonymous account that Mercor helped Chinese labs distil US models. Mercor's CEO denies it and says China is under 1% of revenue, and Mercor is now winding that business down."
+          ],
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "update": false
+        },
+        {
+          "headline": "AMD's AI agents have ported 127 CUDA projects to ROCm",
+          "points": [
+            "The MOAT project screened more than 500 repos, ported 127 programs from CUDA to HIP, opened 119 upstream pull requests and got 38 merged, using about 111 million tokens.",
+            "The tooling is open source under MIT on GitHub (AMD-Ecosystem/moat). It is AMD's most concrete attempt yet to use agents to chip away at Nvidia's software lock-in."
+          ],
+          "url": "https://phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
+          "update": false
+        },
+        {
+          "headline": "Cloudflare releases Clef 2, an open-weight decision model",
+          "points": [
+            "Decision models answer yes/no, multiple-choice and scoring questions with a probability per answer in one pass, rather than generating chat text.",
+            "Clef 2 is built on a Qwen4 backbone with Apache 2.0 weights on Hugging Face. Cloudflare claims up to 2.7x faster responses on long inputs and support for up to 32 images per request, up from 4.",
+            "Pricing on Workers AI is unchanged at $0.24 per million input tokens with no output charge."
+          ],
+          "url": "https://huggingface.co/Cloudflare/clef-2",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "GitHub Copilot adds decision models to its CLI and SDK",
+          "points": [
+            "Now in public preview on all Copilot plans, for programmatic and headless use only. They do not show up in the interactive model picker.",
+            "The SDK's decisions.ask call takes up to 32 structured questions over shared context in one request. In the CLI, copilot -p with --decision reads piped stdin and returns text or JSONL.",
+            "The launch models are gpt-6-luna-decisions and microsoft-decision-1-1. Useful for CI gates, triage and classification steps where you want a probability, not prose."
+          ],
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Queensland government departments and TAFE hit as Woolworths partly recovers",
+          "points": [
+            "Three Queensland government departments, TAFE Queensland and a road safety grant program were breached in separate attacks. Hackers posing as IT workers got to confidential files, including thousands of court documents, and state websites are being taken down for patching.",
+            "Woolworths gift cards work again from Sunday, but online shopping is still down and stores are tracking deliveries with handwritten and spreadsheet systems. Queensland is worst hit because of capacity problems at the Brisbane distribution centre.",
+            "The Monash IVF ransom deadline has passed. The group behind it threatened to leak data on more than 18,000 patients."
+          ],
+          "url": "https://au.news.yahoo.com/empty-shelves-shutdowns-cyber-onslaught-045342216.html",
+          "update": false
+        },
+        {
+          "headline": "CommBank app and NetBank go down on Saturday night, and CBA says it was not a cyber attack",
+          "points": [
+            "The app and NetBank were intermittently unavailable on Saturday evening. Cards, online payments and ATMs kept working.",
+            "CBA declared it resolved at 7:45pm AEDT and blamed a technical issue unrelated to a cyber incident, without giving more detail. With NAB's DDoS outage last week, every big-bank wobble is now being read as an attack."
+          ],
+          "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "Home Assistant 2026.12.2 fixes critical orjson flaws, and Nabu Casa cuts remote access for older versions",
+          "points": [
+            "Trail of Bits found flaws in orjson, the JSON library Home Assistant uses, that can allow code execution when serialising untrusted data and can change what an app reads when parsing it. There is no evidence of exploitation in Home Assistant.",
+            "Everything at 2026.12.1 or older is affected. Update Core and Supervisor to 2026.12.2, and update Music Assistant and ESPHome too if you run them.",
+            "Nabu Casa has disabled remote access through Home Assistant Link for unpatched instances until they update. It can be re-enabled temporarily from the Nabu Casa account page if you are away from home."
+          ],
+          "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Cyberattacks are ravaging the world. And AI is just getting started",
+    "why": "Pulls the past fortnight's attacks into one picture, with numbers showing significant attacks jumping from 6.5 a month to 17 in November.",
+    "url": "https://www.clickorlando.com/news/local/2026/12/13/cyberattacks-are-ravaging-the-world-and-ai-is-just-getting-started/"
+  }
+}
