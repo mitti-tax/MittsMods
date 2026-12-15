@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-16",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Cloudflare signs an $8.6B, seven-year compute deal with an unnamed US AI lab",
+          "points": [
+            "$7.9B is for dedicated CPU servers of Cloudflare's own design, plus more than $750M in prepaid cloud services. It is the first time Cloudflare has reserved hardware for a single customer.",
+            "The deal is worth over $1.2B a year on average and is the biggest in the company's history. Shares rose roughly 7 to 11% on Tuesday.",
+            "About 45% of the capacity lands by mid-2027 and the rest by the end of 2027. Cloudflare will fund about $2.3B of extra capex from its $5.1B cash pile.",
+            "Analysts read it as demand for plain CPU capacity to run AI agents, not just more GPUs."
+          ],
+          "url": "https://finance.yahoo.com/markets/stocks/article/cloudflare-stock-jumps-after-landing-an-86b-ai-deal-its-biggest-ever-154118466.html",
+          "update": false
+        },
+        {
+          "headline": "Police seize more than 300 Akira ransomware servers and domains",
+          "points": [
+            "Europol and the UK's NCA led the operation with the US, Japan, Singapore, Switzerland and others. The main action ran on 9 December and was announced on Monday.",
+            "One suspect was arrested in Romania for allegedly providing bulletproof hosting to Akira and other gangs. Over EUR 3M in crypto and cash was seized.",
+            "Akira has hit more than 12,000 organisations since March 2023 and extorted an estimated EUR 355M. No core members are reported in custody and no decryptor has been released."
+          ],
+          "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+          "update": false
+        },
+        {
+          "headline": "NemesIIS: researchers say one AI-assisted attacker breached 81 US government servers in 13 hours",
+          "points": [
+            "Infrawatch says a Chinese-speaking actor used an AI attack framework it calls Artex on 9 and 10 December, starting about 23 hours after Microsoft's patch.",
+            "Victims reportedly include seven federal agencies, several federal courts, 10 state agencies and 45 local government bodies. Findings have gone to CISA, and the count is not yet independently confirmed."
+          ],
+          "url": "https://cryptobriefing.com/chinese-speaking-hackers-ai-breach-us-government-websites",
+          "update": true
+        },
+        {
+          "headline": "UK regulator orders Meta to keep WhatsApp open to rival AI agents during its probe",
+          "points": [
+            "The CMA's interim order requires Meta to allow third-party AI agents on the same terms as before the investigation opened on 9 December.",
+            "It landed the same day Meta began pulling agents such as Instinct off WhatsApp in most countries. Meta says there is no reason for the CMA to intervene.",
+            "It is not a final ruling, and no decision date has been set. The EU issued a similar order in June."
+          ],
+          "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
+          "update": true
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Bipartisan Senate bill would let Commerce temporarily halt frontier AI models",
+          "points": [
+            "Senators Jim Banks (R) and Andy Kim (D) introduced the Frontier Model Visibility Act on 14 December.",
+            "Commerce could examine models for national security risk and issue temporary cease-and-desist orders stopping testing or rollout that threatens security or public safety.",
+            "It covers closed-model developers with over $500M in annual revenue or a training run costing over $1B. Open-source models are excluded.",
+            "Covered labs would report regularly on security and insider risk, and would have to notify Commerce within 72 hours of a material national security event."
+          ],
+          "url": "https://wearethefrontier.org/world/us/2026/12/14/frontier-model-visibility-act-commerce-oversight",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "GitHub Copilot can now use a computer inside cloud sessions",
+          "points": [
+            "Copilot can run, test and debug apps in its cloud sandbox, driving desktop apps and a preinstalled browser with no local setup.",
+            "It returns screenshots and videos of what it did, so you can check UI changes before reviewing the diff.",
+            "Available in the Copilot app, VS Code, github.com and GitHub Mobile, anywhere cloud sessions are supported."
+          ],
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+          "update": false
+        },
+        {
+          "headline": "GitHub previews an Artifacts tab on pull requests",
+          "points": [
+            "People, apps and agents can attach Markdown or interactive HTML to a PR, pinned to a specific commit: before and after screenshots, perf analysis, diagrams, code tours.",
+            "Agents can read the artifacts to chase regressions or confirm fixes.",
+            "Turn it on under Feature Preview. Publish through the REST API, the gh-pr-artifact CLI extension, the GitHub MCP Server 2.3.0 or later, or Actions."
+          ],
+          "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Anthropic signs on as sole tenant of a new Sydney data centre",
+          "points": [
+            "It has taken a 15-year lease on Macquarie Technology's IC3 SuperWest facility. This follows September's deal at Queensland's Western Downs Digital Park.",
+            "The site costs about $1.1B to build. Macquarie expects around $230M a year in EBITDA once it is fully running.",
+            "Billing starts in three phases: June 2027, September 2027 and by the end of FY2028."
+          ],
+          "url": "https://www.itnews.com.au/news/anthropic-commits-to-second-australian-data-centre-631125",
+          "update": false
+        },
+        {
+          "headline": "Council of Financial Regulators says patching may force banks to pause online services",
+          "points": [
+            "In its quarterly statement, the CFR (RBA, APRA, ASIC and Treasury) says installing security updates could temporarily force firms to suspend some online services.",
+            "It will put system-wide resilience and crisis preparedness first, starting with talks with senior executives at the major financial firms."
+          ],
+          "url": "https://www.insurancejournal.com/news/international/2026/12/15/895867.htm",
+          "update": true
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "Debian 14 Forky sets its freeze dates and targets the second half of 2027",
+          "points": [
+            "Transition and toolchain freeze is 15 March, soft freeze 15 April, and hard freeze 15 May for key packages and those without autopkgtest coverage.",
+            "No full freeze date has been set yet. The aim is to release sooner than recent Debian cycles."
+          ],
+          "url": "https://www.phoronix.com/news/Debian-14-Freeze-Dates",
+          "update": false
+        },
+        {
+          "headline": "Torvalds tells kernel devs to ignore AI-generated bug report noise over the holidays",
+          "points": [
+            "With Linux 7.4-rc7 he said most of the late small fixes were probably for issues flagged by AI tools, and told maintainers to just delete that LLM noise for the season.",
+            "Linux 7.4 final is hoped for Sunday 20 December, with the 7.5 merge window running over Christmas."
+          ],
+          "url": "https://www.phoronix.com/news/Linux-7.4-rc7-Released",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Operation Dystopia: inside the Akira ransomware takedown",
+    "why": "Covers how Akira got in (mostly edge VPNs), why hitting a bulletproof host matters, and why a rebrand is likely. It is a vendor blog, so skip the product plugs.",
+    "url": "https://socradar.io/blog/operation-dystopia-akira-ransomware-takedown/"
+  }
+}
