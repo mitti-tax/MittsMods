@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-17",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Four US states sue Anthropic, OpenAI, Google, Meta and others to halt high-risk AI models",
+          "points": [
+            "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island filed in the US District Court in Rhode Island.",
+            "Defendants also include SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+            "They want a court order stopping development and release of high-risk models until a third-party monitor certifies them safe.",
+            "The filing leans on the labs' own 10% to 25% estimates of a mass catastrophe and the recent AI-driven hacks of US government servers."
+          ],
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+          "update": false
+        },
+        {
+          "headline": "Allstate tells the SEC its Thanksgiving outage was AI-driven cyberattacks",
+          "points": [
+            "The 8-K says suspicious activity started on 18 November and is now believed to be AI-driven attacks.",
+            "Allstate took applications offline and suspended system access, disrupting customer service, agent support and new sales; claims ran on backup plans.",
+            "It says the hit is not material so far, but the investigation is ongoing and it has not said whether data was taken."
+          ],
+          "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Anthropic Economic Index puts AI's boost to US productivity at 0.3 to 1 point a year",
+          "points": [
+            "The most AI-exposed quarter of US industries saw productivity growth about 6 points higher than the rest since 2025.",
+            "No clear difference in wages or unemployment by AI exposure yet.",
+            "Surveyed workers say AI now handles 44% of their tasks, up from 36% in April.",
+            "Four-year computing degree enrolments are almost 20% below their 2024 peak."
+          ],
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "update": false
+        },
+        {
+          "headline": "Anthropic, OpenAI and Meta expose a Russian network using AI to recruit foreigners for the war",
+          "points": [
+            "A Moscow-registered firm, Skala Technologies, used AI tools and fake job ads promising non-combat work to draw people from Africa and Latin America.",
+            "Anthropic banned at least 12 Claude accounts and says the records pointed to frontline military service; OpenAI and Meta flagged the same campaign."
+          ],
+          "url": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "Anthropic launches Sign in with Claude in beta",
+          "points": [
+            "Standard OpenID Connect with PKCE, with Anthropic as the identity provider; apps get a signed ID token with the user's name and optionally email.",
+            "Works from a plugin's MCP server or a normal login page; 22 launch partners include Airtable, Vercel and Zapier.",
+            "Identity only: it uses no Claude credits and does not let the app call Claude or bill the user.",
+            "Developers need a Claude Console org, and new apps stay test-users-only until Anthropic reviews them."
+          ],
+          "url": "https://letsdatascience.com/news/anthropic-launches-sign-in-with-claude-beta-for-plugins-and-ac2f3128",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Woolworths online shopping will stay down until the new year",
+          "points": [
+            "CEO Amanda Bardwell confirmed online services for Woolworths and Big W will not return until 2027.",
+            "JP Morgan estimates the attack could cost Woolworths up to $850M, well above the $180M first-week figure.",
+            "Coles says deliveries to its stores are up 25%."
+          ],
+          "url": "https://www.newsbeep.com/au/1000761/",
+          "update": true
+        },
+        {
+          "headline": "National cabinet to meet on AI and cyber as Canberra eyes tighter data collection rules",
+          "points": [
+            "Albanese will hold a virtual national cabinet next week on AI, cyber security and safeguards.",
+            "Finance Minister Katy Gallagher said rules on how organisations collect and store personal data could be tightened.",
+            "NSW government agencies are now on the breach list; the running count is 54 organisations since mid-November, 34 with personal data accessed.",
+            "Albanese said ASD has not pointed to China as being behind the attacks."
+          ],
+          "url": "https://www.innovationaus.com/data-rules-in-play-as-ai-hacking-wave-hits-nsw-agencies/",
+          "update": true
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "Home Assistant's old SmartThings integration is now dead, with no paid option in Australia",
+          "points": [
+            "From 15 December, Samsung needs a paid Developer Plan (US$4.99 a month, 100,000 API calls, 10 apps) for third-party integrations.",
+            "The plan is sold in only nine countries; Australia is not one of them.",
+            "Nabu Casa's advice is to move devices off SmartThings: Zigbee and Z-Wave via a local adapter, Matter devices shared by pairing code, and brand integrations like Hue and Shelly.",
+            "Samsung appliances are the hard part; the community LocalThings integration controls many over LAN but is unsupported."
+          ],
+          "url": "https://www.nabucasa.com/news/2026-12-15-smartthings-to-home-assistant/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Evidence from scaling agents at Anthropic",
+    "why": "Hard numbers on running 43,000 agents at once: team sizes, how much effort goes to verification, and the security controls that make it workable.",
+    "url": "https://www.anthropic.com/institute/scaling-agents"
+  }
+}
