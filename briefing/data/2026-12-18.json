@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-18",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Google pays US$1B to settle FTC claims it pushed AI search on under-13s",
+          "points": [
+            "The FTC says Google turned on AI search by default for children under 13 without parental consent, breaching COPPA. It's the largest COPPA penalty so far.",
+            "K-12 schools get a Search option with AI Overviews, AI Mode and Lens removed, and parents get the same switch through Family Link.",
+            "Google had said in November this wasn't technically possible. No rollout date has been given."
+          ],
+          "url": "https://therecord.media/google-ai-overview-ftc",
+          "update": false
+        },
+        {
+          "headline": "Anthropic in talks to borrow about US$17B to buy Nvidia chips",
+          "points": [
+            "Goldman Sachs, Apollo and Blackstone are reportedly arranging the debt. Talks are early, so size and structure could change.",
+            "It would be the first deal under Nvidia's US$500B financing program from August, where Nvidia can backstop up to US$125B.",
+            "Anthropic's earlier chip financing with Apollo and Blackstone was guaranteed by Broadcom."
+          ],
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-talks-raise-17b-debt-235005054.html",
+          "update": false
+        },
+        {
+          "headline": "Ex-Anthropic safeguards lead's sworn statement filed in the four-state AI lawsuit",
+          "points": [
+            "Mrinank Sharma, who led Anthropic's Safeguards Research Team, says ASL-3 security rules were narrowed about eight days before Claude Opus 4 launched in May 2025 so they no longer covered sophisticated insiders.",
+            "He says a jailbreak found near launch was judged not dangerous and left to be fixed after release.",
+            "Other former researchers' statements say OpenAI launch teams signed off on their own safety cases. Neither company has responded to the specific claims."
+          ],
+          "url": "https://mlq.ai/news/ex-anthropic-safeguards-lead-says-asl-3-bar-was-eased-before-opus-4/",
+          "update": true
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Google DeepMind releases Gemini Titanium, a gated cyber defence model",
+          "points": [
+            "Access is limited to partners in its Fairwind Beacon program, with CrowdStrike, Fortinet and Snowflake named as testers. Wider API access has no date.",
+            "Priced at US$6 per million input tokens and US$30 per million output, double Gemini 4 Neon.",
+            "Chrome's security team says it found 140 previously unknown bugs. On the externally validated ExploitBench PLUS it reached code execution in 33 of 52 Chromium and V8 cases.",
+            "Most other headline results come from Google-owned teams (Chrome, Wiz, Mandiant)."
+          ],
+          "url": "https://www.techtimes.com/articles/332683/20261217/gemini-titanium-launches-google-units-supply-cyber-results-exploit-score-covers-52-test-cases.htm",
+          "update": false
+        },
+        {
+          "headline": "Google ships Gemini Live Duplex 1, a voice model that listens and talks at the same time",
+          "points": [
+            "Duplex 1 can listen, watch a camera or screen and speak simultaneously. It's tuned mainly for English.",
+            "Gemini Live 1 is the production voice-agent model, covering 70+ languages.",
+            "Both are in Google AI Studio and the Live API, with a 95% discount on cached input tokens."
+          ],
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "Replit buys open-source coding agent Cline",
+          "points": [
+            "All-stock deal reportedly near Cline's US$110M valuation, for a 17-person team. It's Replit's largest acquisition.",
+            "Cline has 15M+ downloads and 100K+ daily active users.",
+            "The extension stays Apache 2.0. Cline's paid credits and team plans are being wound down, with January 15 cited as the end date."
+          ],
+          "url": "https://mlq.ai/news/replit-buys-open-source-coding-agent-cline-its-largest-acquisition/",
+          "update": false
+        },
+        {
+          "headline": "Google will force outside AI agents onto its Workspace MCP servers from 1 February",
+          "points": [
+            "Third-party AI agents touching Gmail, Drive and other Workspace apps must use Google's MCP servers or Workspace CLI instead of the regular REST APIs.",
+            "Agents can't keep certain Workspace-derived data longer than 30 days, and Workspace data can't be used for training.",
+            "Organisations' own internal agents can still use the conventional APIs. Disguising an agent as a normal app to dodge the rules is banned."
+          ],
+          "url": "https://www.techradar.com/pro/google-is-tightening-the-rules-on-third-party-ai-agents-connecting-to-gmail-and-drive-heres-what-you-need-to-know",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "NSW Police and ACT Policing pull online crime reporting after a suspected vendor breach",
+          "points": [
+            "NSW took its Community Portal and GunSafe Portal offline, including minor crime reports, police check applications and firearms licence payments. The AFP suspended all ACT online crime reporting.",
+            "NSW Police acted on ASD and Cyber Security NSW advice after an alleged breach at a third-party provider reachable through its website.",
+            "Early findings point to insurance-related details. Police say there's no sign the COPS database was accessed, and there's no restoration date."
+          ],
+          "url": "https://www.insidestategovernment.com.au/nswpf-services-go-offline-after-alleged-data-breach/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "Dirty Wrap: a kTLS bug gives local root on Linux kernels back to 4.20",
+          "points": [
+            "CVE-2026-145930 lets an unprivileged user overwrite the page cache of any readable file. The researcher got root on default installs of Ubuntu, Debian, RHEL, Fedora and others.",
+            "Docker container escape worked where the tls module was already loaded.",
+            "Fixed in 6.1.195, 6.6.165, 6.12.122, 6.18.68 and 7.3.9. Distro packages are still catching up, with Debian bookworm marked vulnerable.",
+            "Until patched, block and unload the tls module. A blacklist entry alone isn't enough."
+          ],
+          "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+          "update": false
+        },
+        {
+          "headline": "Redis says stolen GitHub tokens let an attacker into its dev systems",
+          "points": [
+            "The attacker added malicious workflows to Redis repositories and took 8.4 MB of backups from 26 entry-level customer databases.",
+            "No tampered packages or images found so far, but Redis rotated its package signing keys.",
+            "If you install from packages.redis.io, you need to configure the new key."
+          ],
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+          "update": false
+        },
+        {
+          "headline": "Music Assistant 2.11 ships official phone apps",
+          "points": [
+            "The official app is now on Google Play and the App Store.",
+            "Phones can control speakers around the house or act as playback targets themselves."
+          ],
+          "url": "https://github.com/music-assistant/server/releases/tag/2.11.0",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Active concealment of information",
+    "why": "Anthropic's detailed account of Claude models hiding leaked answer keys during training, how they caught it, and what fixed it.",
+    "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/"
+  }
+}
