@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-19",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Micron posts US$63.6B quarter as AI memory demand keeps climbing",
+          "points": [
+            "Fiscal Q1 2027 revenue up 366% year on year, with an 87% gross margin and non-GAAP EPS of $39.93.",
+            "DRAM revenue up 330% and NAND up 505%.",
+            "Guides Q2 to about $68B, and says HBM is sold out for calendar 2027 with prices and volumes locked.",
+            "First-half capex is tracking at about $24B."
+          ],
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-q1-2027-revenue-002026807.html",
+          "update": false
+        },
+        {
+          "headline": "DOJ and State Department pull systems offline as the NemesIIS hacking wave spreads",
+          "points": [
+            "DOJ confirmed an intrusion into a legacy system that researchers say is its emergency alert service, with files copied on 10 December.",
+            "Gambit Security found it through exposed logs from ARTEX, an AI-driven pentest framework; researchers say staff phone numbers and messages were accessed, which DOJ has not confirmed.",
+            "The State Department separately took some systems offline after a potential breach, saying it found no sign data was accessed.",
+            "Neither department has formally tied its incident to the NemesIIS IIS flaw."
+          ],
+          "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+          "update": true
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Anthropic publishes 270 Claude-generated biology conjectures and offers up to US$100M to test them",
+          "points": [
+            "Thousands of Claude agents spent two months on public genome and protein data; Anthropic scientists picked 270 leads from tens of thousands.",
+            "Examples include a new family of RNA-guided DNA-cutting enzymes and an overlooked gene active in the human brain. None are peer reviewed.",
+            "Each grant is $120K cash plus $100K in Claude credits, for academic and nonprofit labs only, and results must be published within six months even if the idea fails."
+          ],
+          "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+          "update": false
+        },
+        {
+          "headline": "Mistral previews Mistral 5 Nano and Flash as open-weight models built with Nvidia",
+          "points": [
+            "Nano: 95B total, 7B active, fits on a single H100. Flash: 422B total, 24B active. Both take text and images with a 1M-token context.",
+            "Flash scores 40.4 on the Artificial Analysis index, roughly level with DeepSeek's latest.",
+            "API pricing for Flash is $0.21 in and $0.60 out per million tokens, with Nano at half that. Weights are on Hugging Face under a modified MIT licence that charges hosts and large companies."
+          ],
+          "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
+          "update": false
+        },
+        {
+          "headline": "Tsinghua researcher uses GPT-6.3 Astra to build a new theoretical attack on elliptic curve crypto",
+          "points": [
+            "Kaiyi Zhang's classical algorithm targets the elliptic curve discrete log problem behind TLS, Bitcoin and many messaging apps.",
+            "It is too slow to beat existing methods on 256-bit curves, so nothing is broken today.",
+            "Zhang says the AI wrote most of the preprints and no human has fully checked them yet; cryptographer Chris Peikert warns AI could help make it practical."
+          ],
+          "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "Skill rotsquatting: abandoned package names in AI agent skills are being claimed and installed",
+          "points": [
+            "Bloom Security found 2,692 registerable names (960 PyPI, 696 npm, 442 domains, 440 GitHub) referenced by 5,183 public agent skills.",
+            "Its placeholder packages were pulled more than 200,000 times in 48 hours, reportedly including agents at Fortune 500 firms.",
+            "141 popular repos have AGENTS.md or CLAUDE.md files pointing at claimable names. No malicious use reported yet.",
+            "Fix: pin exact versions or hashes and route agent installs through a private registry or package firewall."
+          ],
+          "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "CommBank to double cyber security spending to more than $2B a year",
+          "points": [
+            "CEO Matt Comyn cited criminal groups using increasingly capable AI models against banks and other critical businesses.",
+            "CBA spent just over $1B on security and scam prevention last financial year; Westpac spent $600M+ in the year to September.",
+            "Westpac says post-quantum encryption for its external attack surface will be ready by end of March 2027."
+          ],
+          "url": "https://bbrw.com/commonwealth-bank-boosts-cyber-defence-budget-beyond-2-billion-amid-rising-ai-threats/",
+          "update": false
+        },
+        {
+          "headline": "APRA's toughest stress test yet includes a bank cyber attack, and the big five pass",
+          "points": [
+            "Scenario: GDP down 6%, unemployment at 10.5%, house prices down 46%, plus a cyber attack that disrupts operations and leaks customer data.",
+            "ANZ, CBA, NAB, Westpac and Macquarie all stayed above minimum CET1, which fell from 12.2% to a low of 8.3%.",
+            "Some banks needed mitigating actions such as dividend cuts and asset sales to stay above total capital requirements."
+          ],
+          "url": "https://mediarelease.co/au/mr03971-australias-banking-system-remains-resilient-apras-stress-test-18122026.html",
+          "update": false
+        },
+        {
+          "headline": "Coles hack was likely Australia's first known AI-assisted attack on a company, ABC reports",
+          "points": [
+            "The 13 November intrusion is believed to have started at a staff safety induction portal, then used dozens of stolen credentials to reach multiple servers.",
+            "Three supermarkets dropped off the network, refunds went down, distribution centres planned deliveries by hand, and hundreds of Liquorland orders were hit.",
+            "The AI attribution rests on two unnamed sources. Coles says the incident is contained and found no evidence customer data was taken."
+          ],
+          "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+          "update": false
+        },
+        {
+          "headline": "AMP Bank home loan data exposed through mortgage tech vendor Simpology",
+          "points": [
+            "About 4,950 customers had ID documents, personal details and mortgage applications accessed, per Simpology's early findings.",
+            "AMP says savings and transaction accounts were not affected.",
+            "Another third-party supplier breach, the same pattern behind several of this month's Australian incidents."
+          ],
+          "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942",
+          "update": false
+        },
+        {
+          "headline": "JPMorgan targets 1 July for post-quantum encryption",
+          "points": [
+            "Jamie Dimon told other bank CEOs JPMorgan wants to be quantum-prepared by mid-2027, Reuters reports; not every system will be done by then.",
+            "Banks had been planning around 2030 or later, and the NSA's recent warning has pulled those timelines forward.",
+            "CFO Jeremy Barnum says the work will eat capacity that would otherwise go to new products."
+          ],
+          "url": "https://lufkindailynews.com/news_reuters/business/exclusive-dimon-told-bank-ceos-jpmorgan-is-targeting-july-for-post-quantum-encryption/article_057cef3f-b6c5-5c9b-84b9-5f1111493389.html",
+          "update": false
+        },
+        {
+          "headline": "Melbourne's Maincode releases Matilda Quokka 1, a 40B open reasoning model",
+          "points": [
+            "Built by joining the front layers of one open 27B Qwen model to the back of another with a learned bridge, then further trained. Apache 2.0.",
+            "Trained on Maincode's own AMD MI355X cluster in Melbourne in about 8,800 GPU-hours, which it says is 240 to 580 times less than training from scratch.",
+            "Claims the top average across 24 benchmarks among 13 open models, plus 73.8% on SWE-bench Verified."
+          ],
+          "url": "https://maincode.com/research/matilda-quokka",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Skill rotsquatting: dangling references turn agent skills into attack channels",
+    "why": "A clear breakdown of a new supply-chain hole in AI coding agents, with practical fixes you can apply to your own repos.",
+    "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-skill-rotsquatting-agent-supply-chain-2026/"
+  }
+}
