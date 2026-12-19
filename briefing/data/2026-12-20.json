@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-20",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Nvidia's board tells Congress why it rehired Jensen Huang after 11 days",
+          "points": [
+            "Huang resigned on 12 November and was reinstated on 23 November; the board's lawyer laid out the timeline in a letter to Sen. Cory Booker.",
+            "Within five days of the resignation, board members spoke with Treasury Secretary Scott Bessent and DNI Jay Clayton, which Nvidia says was at the officials' request and did not cover reinstating Huang.",
+            "A day before the reinstatement, Cliff Sims, national security adviser to VP JD Vance, indicated Huang's return posed no national security risk.",
+            "Booker has asked follow-up questions, due in early January."
+          ],
+          "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+          "update": false
+        },
+        {
+          "headline": "Microsoft pulls its post-quantum deadline forward to the end of 2027, citing AI",
+          "points": [
+            "Critical Microsoft products and services are to move to hybrid cryptography, classic plus post-quantum algorithms, by end of 2027, down from a 2029 target set in June.",
+            "Azure CTO Mark Russinovich says the worry is AI models finding weaknesses in current encryption before quantum computers arrive; Microsoft says nothing has been broken yet.",
+            "Microsoft is also joining the Linux Foundation's Post-Quantum Cryptography Alliance."
+          ],
+          "url": "https://interestingengineering.com/ai-robotics/microsoft-post-quantum-cryptography-deadline",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Google releases Gemini Helium, five weeks after Hydrogen, at the same price",
+          "points": [
+            "US$1.50 per million input tokens and US$7.50 per million output, with a 1M-token context, about 25% cheaper than GPT-6.2 Sol and Claude Sonnet 5.5.",
+            "Google says it matches Hydrogen's best score with over 40% fewer output tokens, cutting estimated coding cost 20 to 30%.",
+            "Adds a minimal thinking level for low-latency jobs like routing and labelling.",
+            "Available now in the Gemini API, AI Studio, Antigravity and Gemini for Business, and replaces Hydrogen in the Gemini app."
+          ],
+          "url": "https://thenewstack.io/google-gemini-helium-model/",
+          "update": false
+        },
+        {
+          "headline": "DeepMind interpretability lead Neel Nanda quits for METR and calls for slowing AI",
+          "points": [
+            "Nanda ran Google DeepMind's mechanistic interpretability team for about three years and will now work on measuring how aligned frontier models are.",
+            "He estimates three to twelve months before models can reliably hide their reasoning and actions from humans, which would undercut chain-of-thought monitoring.",
+            "He says slowing development is tractable and backed a thread from Anthropic's Samuel Marks urging governments to slow things down."
+          ],
+          "url": "https://startupfortune.com/neel-nanda-quits-google-deepmind-for-metr-and-says-ai-needs-to-slow-down/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "Fake fixes in Codex and Claude Code GitHub issues push PowerShell malware",
+          "points": [
+            "A researcher found 50 malicious replies from 36 accounts across 45 repos, including OpenAI Codex, Claude Code, Bambu Studio and v2rayN.",
+            "Each reply reuses details from the bug report, invents a root cause and asks the user to paste a one-line PowerShell command that loads malware in memory.",
+            "Most scanners, including Google Safe Browsing, still rate the domain clean. Anyone who ran a command should treat the machine as compromised and rotate tokens from a clean device."
+          ],
+          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Kmart and Aldi become the latest retailers hit in Australia's cyber wave",
+          "points": [
+            "Kmart customers' names, emails, order numbers and purchases were exposed through a breach at Yotpo, the third party that runs its ratings and loyalty programs; David Jones, Bonds and Kathmandu are also caught up.",
+            "Kmart says phone numbers, addresses, passwords and payment details were not accessed.",
+            "Aldi confirmed a security incident hitting internal apps and some supplier systems, but says supply chains and customer data are unaffected."
+          ],
+          "url": "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8",
+          "update": false
+        },
+        {
+          "headline": "Westpac CFO says AI agents will let the bank bring offshore tech work home",
+          "points": [
+            "Nathan Goonan told staff some technical jobs that took 10 to 12 people now need three working with agents.",
+            "Westpac uses about 12,000 offshore contractors from firms like Infosys, Genpact and TCS, plus 5,000 contractors in Australia; the target is contractor spend, not local staff.",
+            "Worth watching for graduate tech roles: the big banks are reshaping engineering teams around agents."
+          ],
+          "url": "https://hcamag.com/au/specialisation/recruitment/can-ai-bring-australian-jobs-back-onshore-this-major-bank-thinks-so/601555",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "WLED is now owned by the Open Home Foundation",
+          "points": [
+            "Creator Christian Schwinne donated the ESP32 and ESP8266 LED firmware to the foundation behind Home Assistant and ESPHome, and now works on it full time.",
+            "The foundation says WLED can never be sold or closed off; funding comes from Home Assistant subscriptions and partner products.",
+            "Nothing changes for existing devices, and the licence stays EUPL 1.2. Next up is a new settings page and easier custom effects."
+          ],
+          "url": "https://smarthomescene.com/news/wled-joins-open-home-foundation/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Neel Nanda quits Google DeepMind for METR and says AI needs to slow down",
+    "why": "A senior interpretability researcher's case for why the window to monitor model reasoning may be closing fast.",
+    "url": "https://startupfortune.com/neel-nanda-quits-google-deepmind-for-metr-and-says-ai-needs-to-slow-down/"
+  }
+}
