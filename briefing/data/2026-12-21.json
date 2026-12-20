@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-21",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "US Senate unanimously passes a chip export bill aimed at China and Iran",
+          "points": [
+            "S.6088 bundles the AI Overwatch Act, Chip Security Act and Match Act, which were dropped when the defence spending bill failed.",
+            "Blocks exports of the most powerful AI chips and chipmaking equipment to companies in China and Iran.",
+            "Requires companies to track where their advanced chips physically are.",
+            "Goes to the House next, which could take it up as soon as Monday US time."
+          ],
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+          "update": false
+        },
+        {
+          "headline": "Nvidia asks AI cloud providers to vet their customers' customers",
+          "points": [
+            "Compliance documents seen by CNBC ask neoclouds to report suspected export control breaches to Nvidia and hand over vetting records on request.",
+            "Follows a US rule from 19 November that curbs Chinese companies' remote access to advanced AI chips.",
+            "A Singapore reseller says small GPU deals now take 8 to 12 months to close."
+          ],
+          "url": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
+          "update": false
+        },
+        {
+          "headline": "ServiceNow patches a critical AI Platform sandbox escape that was exploited before the fix",
+          "points": [
+            "CVE-2026-138442 (CVSS 9.3) lets an unauthenticated attacker escape the script sandbox and run code on an instance.",
+            "ServiceNow saw limited exploitation and has told affected customers directly; it has not said how many.",
+            "Hosted instances are already patched. Self-hosted customers need the Zurich, Australia or Brazil patch releases now.",
+            "Same release fixes an 8.7 XSS and a 6.9 unauthenticated data modification bug."
+          ],
+          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Anthropic's next Opus model will refuse LLM pretraining research",
+          "points": [
+            "Blocks work on pretraining data, tokenizers, architectures, optimizers and scaling at all model sizes.",
+            "Non-LLM ML such as fraud detection, financial models and recommenders is not affected, and most RL and kernel work is not blocked.",
+            "Blocked requests visibly fall back to an earlier Claude model in Anthropic's apps; API developers opt in to the fallback.",
+            "Anthropic's reason is that efficiency gains could let China close a lead it puts at 6 to 12 months. Hugging Face's CEO and Nvidia criticised it, and Musk agreed with Nvidia."
+          ],
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "update": false
+        },
+        {
+          "headline": "Meta releases Muse Glimmer 1.5, a 30B open-weight model under Apache 2.0",
+          "points": [
+            "Dense 30B multimodal model that takes image and video input, with adjustable reasoning effort.",
+            "Fits a 1M token context in 32 GB of RAM with a 4-bit KV cache; INT4 and NVFP4 weights are about 22 GiB.",
+            "Runs on llama.cpp, vLLM, SGLang and ExecuTorch, and fine-tunes with PyTorch's TorchTitan.",
+            "Meta claims 74.1 on DeepSWE against 63.0 for Qwen4-35B-A3B."
+          ],
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "update": false
+        },
+        {
+          "headline": "OpenAI's GPT-Live-1.2 adds live video to ChatGPT voice and the API",
+          "points": [
+            "Full-duplex model that listens, talks and watches a camera or shared screen at the same time.",
+            "Now the default voice for Plus, Pro, Business and Enterprise; free users get a smaller Quip variant.",
+            "The API version supports video and adds a speech_eagerness setting to tune how quickly it responds."
+          ],
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "Google open-sources SpannerCG, a code graph index for coding agents",
+          "points": [
+            "Indexes symbols, call paths and cross-repo dependencies so agents query a graph instead of reading files turn by turn.",
+            "Google's internal tests showed up to 50% fewer tokens and 65% fewer tool calls, varying by codebase and agent.",
+            "Exposed over MCP for Claude Code, Codex and Antigravity, but needs Spanner Enterprise or a 90-day free local dev edition."
+          ],
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "update": false
+        },
+        {
+          "headline": "GitHub Copilot cloud sessions can now load your skills and agents from a dotfiles repo",
+          "points": [
+            "Personal skills, custom agents and instructions sync from your dotfiles repository into Copilot cloud sessions.",
+            "Available on github.com and Enterprise Cloud now, with Enterprise Server 3.25 planned."
+          ],
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Home Affairs takes some online services offline after a cyber incident",
+          "points": [
+            "The department posted on Sunday that a limited number of non-core forms and portals were pulled while it investigates.",
+            "No data exposure or attribution confirmed yet.",
+            "It is the department that runs national cyber policy; IronSights counts more than 90 Australian organisations hit this month."
+          ],
+          "url": "https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef",
+          "update": false
+        },
+        {
+          "headline": "ACCC lets banks jointly plan shared regional hubs and a cash transport backup",
+          "points": [
+            "Two interim authorisations let ABA member banks coordinate without breaching competition law.",
+            "One covers contingency plans if Armaguard, the main national cash carrier, is disrupted or folds.",
+            "The other allows a trial of up to ten shared staffed banking hubs in regional towns, expected in 2027."
+          ],
+          "url": "https://thedailyscrumnews.com/australian-banks-win-approval-to-plan-shared-regional-banking-hubs-and-cash-backup-arrangements",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "Project Zero shows the Linux TCP remote root bug does not need MPTCP",
+          "points": [
+            "Jann Horn showed CVE-2026-98432 (CVSS 9.8, present since kernel 4.4) can be triggered by one ordinary TCP connection.",
+            "Turning off MPTCP is no longer a safe mitigation; any internet-facing box on an unpatched kernel is exposed.",
+            "Fixes landed upstream in October and in Debian, Proxmox and RHEL since; check your distro kernel and confirm you rebooted into it."
+          ],
+          "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Gaming & modding",
+      "stories": [
+        {
+          "headline": "Konami breach exposes up to 2.24 million Japanese store accounts and some game keys",
+          "points": [
+            "Names, birth dates, addresses, phone numbers, emails and purchase history from 2003 onward may be exposed; passwords and cards were not.",
+            "Some PC game and DLC codes may have leaked, including ones already sold.",
+            "The Konami Style store is offline while the investigation continues."
+          ],
+          "url": "https://automaton-media.com/en/news/konami-reports-security-breach-at-japan-online-store-with-2-24-million-accounts-potentially-affected-alongside-digital-game-codes/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Mathematical proof discovery with Gemini",
+    "why": "Google's multi-agent system on eight open maths problems, with how proofs were checked in Lean and by experts.",
+    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+  }
+}
