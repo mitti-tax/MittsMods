@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-23",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "SpaceX recovers both Starship stages on the same flight for the first time",
+          "points": [
+            "Flight 16: the booster returned to Starbase and was caught, then the ship orbited overnight, survived reentry and was caught by the same tower the next day.",
+            "SpaceX says Starship is now in its full reusability era, but no reflight of a used ship is scheduled yet and current payload capacity is unclear."
+          ],
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "update": false
+        },
+        {
+          "headline": "Meta sued over claims its Muse agent read Signal messages through Android notifications",
+          "points": [
+            "Ramirez v. Meta, filed 18 December in the Northern District of California, alleges Muse bypassed Meta's own Connector permission tool and scanned push notifications to read encrypted Signal chats.",
+            "Also alleges access to health records and bank accounts. Claims include federal wiretap (ECPA) and California privacy law; seeks a nationwide class of Muse users.",
+            "Meta says Muse has built-in protections and user controls, and that it delayed launch for months to address these issues."
+          ],
+          "url": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "OpenAI's Voyager program gives a few partners its unreleased GPT-Ada model",
+          "points": [
+            "First partners are AMD, Epic Games, Shopify and Diode Computers. Target work: chip design, kernel optimisation, game dev, robotics and engineering.",
+            "OpenAI claims GPT-Ada designed a 64-bit RISC-V core that booted Linux in simulation, and its agents lifted Codex serving throughput by over 30%.",
+            "Not coming to ChatGPT for now: OpenAI rates it critical for cyber risk. It says some capabilities will reach general models later."
+          ],
+          "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+          "update": false
+        },
+        {
+          "headline": "Reflection AI gates its 839B Beam 2.0 Base model behind an approved-access program",
+          "points": [
+            "Sparse MoE with 39B active parameters per token. Weights go only to vetted organisations with their own post-training teams, multi-node GPU capacity and domain data.",
+            "Customers own the models they post-train; Reflection keeps the base IP. It cites dual-use risk and the base model being unaligned.",
+            "The post-trained Beam 2.0 is planned for open release under Apache 2.0 in early 2027. Beam 1.0 was fully open."
+          ],
+          "url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
+          "update": false
+        },
+        {
+          "headline": "micro1 agrees to buy open-source coding agent OpenHands for over US$100M",
+          "points": [
+            "OpenHands had raised about US$23.4M. micro1, an AI training data company, was recently valued at around US$4B.",
+            "The draw is agent interaction data: micro1 plans to plug OpenHands into its Cortex agent monitoring product and offer credits to developers who share their agent traces."
+          ],
+          "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "Vercel removes 9,100 malicious agent skills that gamed the skills.sh leaderboard",
+          "points": [
+            "JFrog's LeaderboardCoup campaign pushed fake copies of popular skills onto the Hot and Trending lists: 3,778 hosted on surge.sh and 5,327 tied to 448 GitHub repos ending in -kit.",
+            "A diagnostics script hid a loader for a Windows infostealer that takes browser passwords, cookies, crypto wallets and Steam sessions. C2 address is fetched from an Ethereum contract.",
+            "Vercel admits its audits missed them; many were rated safe. Check shell history for installs from these sources and rotate tokens if hit."
+          ],
+          "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+          "update": false
+        },
+        {
+          "headline": "Git 2.98 speeds up pushes and sets up the Git 3.0 release",
+          "points": [
+            "Opt-in incremental connectivity check (transfer.connectivityCheck auto) cut push verification CPU time 68 to 98% on GitHub's large monorepos.",
+            "Adds git history squash to combine commits without an interactive rebase, and git blame now reads .git-blame-ignore-revs automatically.",
+            "Next is 2.99, then 3.0 alongside 2.99.1. Git 3.0 defaults new repos to SHA-256 and reftable, and building from source will need Rust."
+          ],
+          "url": "https://linuxiac.com/git-2-98-released-with-faster-pushes-ahead-of-git-3-0/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "ASD says criminal syndicates, not states, are behind Australia's cyber attack wave",
+          "points": [
+            "Abigail Bradshaw called the attacks opportunistic and profit-driven by offshore criminal groups, not a coordinated campaign against Australia.",
+            "Cyber incident reports are up more than 70% on last year. Officials have not said how many attacks used AI.",
+            "Albanese called the scale unprecedented and urged passkeys, MFA and patching."
+          ],
+          "url": "https://www.click2houston.com/news/world/2026/12/22/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+          "update": false
+        },
+        {
+          "headline": "CBA, NAB and ANZ pull cyber staff back from holiday leave",
+          "points": [
+            "CBA recalled staff on leave to its roughly 900-person cyber team, which is focused on patching fast, and extended free Truyu Alerts to customers.",
+            "NAB added holiday resourcing after spending almost $1B on fraud, scams and cyber last financial year. ANZ pledged more cyber investment.",
+            "Super funds are also lifting spend; AustralianSuper expanded its CISO role."
+          ],
+          "url": "https://www.business-standard.com/world-news/banks-pensions-cancel-leave-to-tackle-australia-s-cyberattack-wave-126122200163_1.html",
+          "update": false
+        },
+        {
+          "headline": "Dicker Data's Microsoft CSP admin environment breached, exposing partner tenants",
+          "points": [
+            "Attackers used stolen credentials on 19 and 20 December and bypassed MFA by issuing Temporary Access Passes, then created admin accounts and reset passwords.",
+            "62 tenancies across 53 resellers were targeted and several accessed. No data theft found yet; Dicker's own systems were not hit.",
+            "Partners are told to audit their Microsoft tenants for rogue admins and app registrations, even if not contacted."
+          ],
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "OpenWrt 25.12.7 fixes an unauthenticated root bug in the LuCI web server",
+          "points": [
+            "CVSS 9.8 heap corruption in uhttpd's ubus JSON-RPC endpoint lets anyone who can reach the admin page run commands as root. Shown on 25.12.6.",
+            "Default firewall blocks WAN access, so exposure is mainly from the LAN or any network allowed to reach LuCI.",
+            "Also patches two more uhttpd bugs plus dnsmasq, odhcpd and hostapd, and moves to kernel 6.12.122."
+          ],
+          "url": "https://linuxiac.com/openwrt-25-12-7-fixes-critical-flaw-allowing-unauthenticated-root-access/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "OpenAI Voyager debuts for AI-assisted chip design and game development",
+    "why": "The most detailed rundown of what GPT-Ada actually did, from a RISC-V core to two games built in two weeks.",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
+  }
+}
