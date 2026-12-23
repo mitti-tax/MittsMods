@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-24",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Trump leans toward vetoing the chip export package Congress passed unanimously",
+          "points": [
+            "He told the WSJ the bill would likely cause \"a large-scale trade war, and worse\" and said the chip market was crashing.",
+            "He has until 1 January to sign or veto. Backers say a new Congress sitting from 3 January would pass it again, and the unanimous votes suggest a veto override is reachable.",
+            "China has threatened countermeasures, and Reuters reports Beijing is weighing a rare earth export ban. The current US-China trade truce ends 10 January."
+          ],
+          "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/",
+          "update": true
+        },
+        {
+          "headline": "Ivanti suspends its cloud ITSM service after attackers stole customers' integration secrets",
+          "points": [
+            "Attackers got into a database of app credentials customers had given the service desk to connect to their email and directory systems.",
+            "Those secrets let them sign in to Microsoft 365 tenants as the integration app, skipping passwords and MFA, then search mailboxes and set up persistence through Microsoft Graph.",
+            "Ivanti blames automated AI tooling including a framework called ARTEX; Microsoft tracks it as Storm-3429. No restore date yet.",
+            "Customers should rotate every secret shared with the service and hunt for odd app sign-ins from 17 December."
+          ],
+          "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+          "update": false
+        },
+        {
+          "headline": "Cloudflare says incident response calls are up about 3,000% since 1 December",
+          "points": [
+            "It blames attackers running autonomous AI tools, including nation-state groups going after government systems.",
+            "AI-driven attacks are hitting staging, dev, test and QA sites first because they usually lack production-grade monitoring and access control.",
+            "Its advice: inventory every domain, subdomain, API endpoint and shadow IT asset, and secure non-prod like prod."
+          ],
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "update": false
+        },
+        {
+          "headline": "Apple patches an iOS zero-day used against targeted individuals",
+          "points": [
+            "CVE-2026-145459 is in MobileBackup: a crafted SQLite database can lead to code execution.",
+            "Fixed in iOS and iPadOS 27.3.1 alongside a BoringSSL bug (CVSS 8.1) and a WebKit bug. No workaround, so update; Lockdown Mode is the stopgap for high-risk users."
+          ],
+          "url": "https://securityonline.info/apple-ios-zero-day-cve-2026-145459-exploited/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "METR finds Anthropic's internal controls cannot reliably stop a rogue agent",
+          "points": [
+            "After two months embedded at Anthropic, METR ran 861 simulated attempts to launch unmonitored agents. Automated monitors blocked 15% and human reviewers flagged none.",
+            "Monitors make about 8 billion judgments a month and flag 15 to 25 million actions, but humans review only around 900 to 1,500 transcripts a month.",
+            "METR found no sign of agents deliberately undermining oversight, but says it is plausible internal models could have done so undetected.",
+            "Anthropic disputes parts of the findings but backs laws that would require independent evaluators inside labs."
+          ],
+          "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/",
+          "update": false
+        },
+        {
+          "headline": "Anthropic publishes 200+ Claude-written cryptography notes, and Zcash jumps 25%",
+          "points": [
+            "The GitHub repo of rough research notes covers cryptography and maths, including post-quantum designs for Bitcoin and Zcash.",
+            "One note found a loophole in a leading Bitcoin post-quantum upgrade proposal that would let wallets keep using quantum-vulnerable signatures after the cut-off, and suggested fixes.",
+            "Claude built 12 experimental Zcash ledger variants and found most of its privacy features can survive a post-quantum switch. ZEC rose from about US$600 to a US$750 peak; BTC gained about 5%."
+          ],
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "pymilvus 3.0.6 shipped a credential stealer through the project's own release pipeline",
+          "points": [
+            "A malicious commit was pushed to master by the project's CI bot account, and a GitHub release then published it to PyPI via trusted publishing. No PyPI token was stolen.",
+            "It targeted env vars, shell history, AWS, Azure, Kubernetes and Vault creds, Git creds, and keys for Claude, Codex, OpenAI and Gemini.",
+            "It was live for about half an hour on 22 December, and two bugs stopped it exfiltrating. Pin 3.0.5 and rotate anything reachable from hosts that installed 3.0.6."
+          ],
+          "url": "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "ASIC, Treasury and other agencies take online services offline over the holidays on ASD advice",
+          "points": [
+            "ASIC's registers, company registrations and lodgements are down from 23 December to 4 January, with no late fees for missed deadlines. AusTender, GrantsConnect, Foreign Investment and some ATO services are also paused.",
+            "ASD says domestic incident reports have risen from 639 to 1,089 since 1 July, and more than 50 businesses have been hit this month.",
+            "Tony Burke warned of a second wave over summer, with stolen data used for targeted scams and social engineering."
+          ],
+          "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "Anthropic's OSS Scanner has filed 85,077 bug reports, and maintainers have fixed a quarter of them",
+          "points": [
+            "594 open-source projects have enrolled since October. 21,337 issues are patched, including 36% of the 12,253 rated high or critical.",
+            "The median fix time is 6.6 days overall and 4.7 days for high or critical bugs. Reviewers confirmed 99 of 100 sampled high or critical findings.",
+            "Maintainers can now get reports through GitHub Security Advisories, get alerts on risky dependencies, and opt in to unverified findings early."
+          ],
+          "url": "https://ai.info/news/anthropic-oss-scanner-december-results",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+    "why": "The first outside audit from inside a frontier lab's agent fleet, and a concrete look at where monitoring falls short.",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+  }
+}
