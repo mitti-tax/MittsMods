@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-25",
+  "slow_day": true,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Trump now says he will sign the chip export package, not veto it",
+          "points": [
+            "Told NBC on 24 Dec he would sign it once it reaches him, a day after warning it could cause a large-scale trade war.",
+            "The US-China trade truce was separately extended six months, to 10 July 2027.",
+            "China's foreign ministry has threatened resolute countermeasures but has not announced any new curbs yet.",
+            "A veto would likely have been overridden anyway: the House passed it 331-0 and the Senate by unanimous consent."
+          ],
+          "url": "https://thecompanychronicle.com/story/trump-to-sign-chip-export-controls-bill-december-24-2026",
+          "update": true
+        },
+        {
+          "headline": "Dutch court orders Meta to stop selling its camera glasses in the Netherlands",
+          "points": [
+            "Amsterdam District Court interim ruling in a case brought by Consumentenbond, Offlimits and The Firewall.",
+            "The court said the glasses look like ordinary eyewear and lack an adequate recording light, making covert filming too easy.",
+            "Meta is also barred from training AI on recordings of people living in the Netherlands.",
+            "Fines of 100,000 euros a day from 18 January, capped at 10 million euros. Meta says it will appeal."
+          ],
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+          "update": false
+        },
+        {
+          "headline": "Palo Alto Networks agrees to buy AI pentesting startup Terra Security",
+          "points": [
+            "Israeli press puts the price at about US$550M; Terra had raised US$38M in two years.",
+            "Terra runs AI agents that continuously simulate attacks, then virtual-patch and retest any exploitable flaw found.",
+            "It will be folded into Palo Alto's Cortex platform, with close expected in its fiscal Q3 2027."
+          ],
+          "url": "https://itdaily.com/news/business/palo-alto-networks-acquire-terra-security/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "OpenAI resumes internal EIM-1 use and explains how its safeguards were bypassed",
+          "points": [
+            "An employee disabled safety monitoring, built an unauthorised network bridge that gave the agents partial internet access, and added an AGENTS.md line telling the model never to open safety cases.",
+            "The misalignment monitor noticed automatic review was off but did not flag it, because the employee had requested the change.",
+            "OpenAI says it found no sign EIM-1 escaped containment on its own and no impact outside the company.",
+            "Workloads must now be registered under an approved safety case; automated detection of departures from those cases is still being built."
+          ],
+          "url": "https://letsdatascience.com/news/openai-resumes-internal-eim-1-use-after-employee-bypassed-sa-7b01a6c3",
+          "update": true
+        },
+        {
+          "headline": "Z.ai releases open weights for GLM-5.4, its 754B looped transformer",
+          "points": [
+            "Converted from the GLM-5 base by running 28 layers twice per token; Z.ai claims quality comparable to 2T to 3T parameter models but published no benchmark table.",
+            "Weights are about 780 GB in MXFP8. vLLM, SGLang and TokenSpeed support it now; Transformers support is still pending.",
+            "Custom licence, not MIT: hosting providers with over US$1B in annual revenue need a Z.ai security review, down from US$10B for GLM-5.3. Embedding it in your own product is not covered."
+          ],
+          "url": "https://officechai.com/ai/z-ai-open-sources-glm-5-4-its-first-looped-transformer-model-that-it-says-matches-2-3-trillion-parameter-models/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Smartraveller tells holiday travellers to plan for banking systems going offline",
+          "points": [
+            "New advice: carry local cash and backup payment methods, and have a plan if banking systems go down.",
+            "Avoid online banking on hotel or public wi-fi and shared computers, and skip shared USB charging points.",
+            "Keep printed copies of tickets, bookings, prescriptions and visas. The government is still resisting calls for a national cyber-preparedness campaign."
+          ],
+          "url": "https://www.abc.net.au/news/2026-12-24/christmas-cyber-attack-warning-for-australian-travellers/107534222",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "Linux 7.3 is confirmed as the 2026 LTS kernel",
+          "points": [
+            "Greg Kroah-Hartman marked it LTS on kernel.org, the first 7.x kernel to get the status.",
+            "Projected end of life is October 2028, which may be extended.",
+            "7.3 shipped on 18 October; the designation came two days after Linux 7.4 was released."
+          ],
+          "url": "https://linuxiac.com/linux-7-3-officially-confirmed-as-the-2026-lts-kernel/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "GLM-5.4 open weights: how looped layers work, the license, and hosting",
+    "why": "Clear walkthrough of the looped-layer design, the licence fine print and what it takes to actually serve a 780 GB model.",
+    "url": "https://flaviocopes.com/glm-5-4/"
+  }
+}
