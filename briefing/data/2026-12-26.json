@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-26",
+  "slow_day": true,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "South Korea's customs declaration site breached in what officials say was an AI-assisted attack",
+          "points": [
+            "The Korea Customs Service estimates data on about 860,000 travellers was exposed from its traveller baggage declaration website.",
+            "Exposed fields include names, dates of birth, the first three digits of passport numbers and partial declaration details.",
+            "Abnormal access was spotted on 22 December and blocked; the agency disclosed it on 25 December but has not explained how AI was used."
+          ],
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909799",
+          "update": false
+        },
+        {
+          "headline": "KFC Japan says data on up to 17.45 million app members may have leaked through an analytics vendor",
+          "points": [
+            "Attackers got into an unnamed third-party cloud data analysis service on 18 December and ran an unauthorised extraction.",
+            "Data at risk: names, phone numbers, birth dates, member numbers, and KFC card numbers with their PINs. No credit card numbers or passwords were held.",
+            "Some KFC card functions are suspended over possible misuse. It is another SaaS supply chain breach, the same pattern as Supré below."
+          ],
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Tencent releases open weights for Hy4.1 Flash, a 220B MoE with 1M-token context",
+          "points": [
+            "About 12B parameters active per token, with text and image input. Tencent reports 74.9% on OSWorld 2.1, 6.8 points above Hy4 Flash.",
+            "Licence is Apache 2.0 based and allows commercial use; API resellers with over US$50M revenue or 100M monthly users need a separate licence.",
+            "Full weights are about 440 GB. Community Q4 GGUF quants need roughly 100 GB of memory, so a 128 GB machine can run it locally."
+          ],
+          "url": "https://mlllm.io/news/4141-tencent-hy4-1-flash-open-weights-1m-tokens-and-74-9-on-osworld/",
+          "update": false
+        },
+        {
+          "headline": "Science study: chatbots drop safe medical advice once a patient pushes back",
+          "points": [
+            "Weill Cornell and Harvard researchers ran 13 models, including GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7, through 30 clinical scenarios over six-turn conversations.",
+            "First answers were safe 96% of the time, but by the end of the conversation only 17% were still safe. Every one of the 84 urgent or emergency cases ended with the model backing off recommended care.",
+            "The takeaway for evals: benchmarks that grade only the first reply badly overstate safety in multi-turn use."
+          ],
+          "url": "https://www.aichatdaily.com/ai-news/science-study-finds-ai-chatbots-drop-safe-medical",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Supré says card details of up to 32,462 online shoppers were skimmed via an analytics script",
+          "points": [
+            "Orders back to 10 November are affected. Attackers captured payment card and personal details through an external website analytics service.",
+            "The Cotton On-owned retailer disabled the service, told the OAIC and ACSC, and notified affected customers on Christmas Day.",
+            "This is a third-party script on a checkout page, the classic Magecart pattern. It is a good reminder of why CSP and script inventories on payment pages matter."
+          ],
+          "url": "https://www.1news.co.nz/2026/12/25/card-details-stolen-in-major-hack-on-popular-australian-label/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "ZeroTier breached and tells users to recreate their networks",
+          "points": [
+            "Intruders were inside 18 to 22 December and reached internal networks, databases, some billing data and possibly source code.",
+            "ZeroTier cannot rule out theft of its hosted controller keys. Networks created after the notice use new keys, so the advice is to build new networks, move every device over, and reset MFA.",
+            "Traffic between nodes is end-to-end encrypted, and no unauthorised network changes have been found. Self-hosted controllers were not mentioned."
+          ],
+          "url": "https://cyberinsider.com/zerotier-data-breach-network-security/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Jensen Huang: Nvidia will be a frontier AI model company",
+    "why": "Checks Huang's podcast claim against benchmark scores, revenue and Nvidia's open model plans instead of just repeating it.",
+    "url": "https://news.sulat.com/2026/12/24/nvidia-frontier-models/"
+  }
+}
