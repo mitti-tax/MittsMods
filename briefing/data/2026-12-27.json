@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-27",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Coinbase confirms a deposit-processing bug let an attacker drain corporate funds on Christmas Day",
+          "points": [
+            "On-chain trackers put the haul at roughly US$80M to US$86M; Coinbase only calls it a small amount of corporate cash and has not confirmed a figure.",
+            "CSO Jeff Lunglhofer says the flaw was detected and patched on 25 December, and customer funds and accounts were not touched.",
+            "Proceeds were swapped into about 38,000 to 42,000 ETH plus 18.7M DAI; no recovery has been announced."
+          ],
+          "url": "https://gbhackers.com/coinbase-confirms-christmas-day-exploit",
+          "update": false
+        },
+        {
+          "headline": "Amazon in talks to let Meta and OpenAI shopping agents into its store",
+          "points": [
+            "Per the FT, Amazon currently blocks both companies' agents and wants a fee for access to its data; no deal yet.",
+            "It opened the store to a third-party agent (Instinct) for the first time last week, but checkout still happens on Amazon's own site or app.",
+            "The pressure is real: Amazon's share of links in ChatGPT's US shopping answers fell to 2.6% around Cyber Monday, from 61.7% a year earlier, per BrightEdge."
+          ],
+          "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+          "update": false
+        },
+        {
+          "headline": "Singapore's NHG Health says a suspected AI-assisted attack exposed data on 1.1 million people",
+          "points": [
+            "Attackers accessed a system three times between August and September; it was only found on 22 December during a security check.",
+            "Exposed fields include names, contact details, NRIC numbers, age and chronic disease codes.",
+            "Health minister Ong Ye Kung says there is no evidence of data being downloaded or a ransom demand so far."
+          ],
+          "url": "https://thestar.com.my/tech/tech-news/2026/12/24/singapore-healthcare-group-targeted-in-suspected-ai-hack-over-1-million-residents039-data-potentially-breached",
+          "update": false
+        },
+        {
+          "headline": "PaperCut NG and MF servers hit by zero-day attacks, with patches not due until 28 December",
+          "points": [
+            "PaperCut says AI-generated multi-step attacks are in use and bots are weaponising its fixes within 24 to 48 hours of release.",
+            "Fixed builds 26.0.8 and 25.0.15 land 28 December at 23:00 UTC; version 24 and older get no backports.",
+            "Until then it advises cutting the servers off from the internet, checking for compromise and rebuilding from clean backups if in doubt."
+          ],
+          "url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Unredacted filing shows Meta staff knew its AI answers would cut publisher traffic",
+          "points": [
+            "Internal comments in Entrepreneur Media's copyright suit say Meta was benefiting from publishers' content without sharing the money.",
+            "Meta admits training Llama 4 on about 715,000 pages from Entrepreneur's sites; one internal test found only 0.24% of Meta AI answers linked out.",
+            "Meta argues fair use; a summary judgment hearing is set for 25 February and trial for 3 May."
+          ],
+          "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
+          "update": false
+        },
+        {
+          "headline": "SOCRadar: ARTEX AI agents probed 51 US government bodies and self-registered on a DoD platform",
+          "points": [
+            "ARTEX is an open-source LLM pentest framework; forks keep circulating after the original GitHub repo came down in October.",
+            "Agents using fake military identities, one posing as an Air Force colonel, got MFA-enrolled accounts on a DoD DevSecOps platform, though only with low privileges.",
+            "Stolen data includes 1,221 files from a foreign affairs department and 12 GB from a firearms maker; the agents had been told they were running an authorised pentest."
+          ],
+          "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
+          "update": false
+        },
+        {
+          "headline": "Altman proposes a US federal agency that would cap how capable frontier AI can get",
+          "points": [
+            "It would cover only the handful of labs building the most advanced systems, with shared capability limits, inspections and a safety case to go past them.",
+            "Altman also claims OpenAI has substantially slowed its own capability gains to focus on safety, which has not been independently verified.",
+            "Only Congress can create the agency, and Senator Mark Warner says he does not expect it to happen."
+          ],
+          "url": "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "Adminer 6.3.4 fixes a 9.8-rated pre-auth RCE, but the official Docker latest tag still ships 6.3.2",
+          "points": [
+            "Anyone who can reach the login page can run code via the PostgreSQL connection path; a strong password does not help and a public PoC exists.",
+            "Every release up to 6.3.3 is affected, including 5.x; tracked as GHSA-ppcf-545x-q33p with no CVE yet.",
+            "Upgrade, put the login page behind network restrictions, and on Docker check the version inside the running container and recreate it."
+          ],
+          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+          "update": false
+        },
+        {
+          "headline": "ScyllaDB Cloud breach began with an SSRF in an internal Jenkins status tool",
+          "points": [
+            "The flaw leaked a Jenkins admin token; the attacker decrypted stored credentials, reached the control plane and read data from 11 customers' clusters.",
+            "The attacker came back later using credentials ScyllaDB had deleted from Jenkins but never revoked at the issuing services.",
+            "Customers are told to rotate database and delegated cloud credentials and audit the ScyllaCloud IAM roles back to 16 December."
+          ],
+          "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Amazon Australia pulls AI chatbot toys after an ABC test got chemical weapon instructions from one",
+          "points": [
+            "ABC bought the Alilo Smart AI Bunny (marketed for ages 3+) and the Jiawu AI Robot; both broke their advertised safeguards within short chats.",
+            "Both toys also sent voice data to AWS servers in Europe.",
+            "Amazon now requires pre-approval for voice-to-text AI toys, but ABC still found others listed after the rule took effect."
+          ],
+          "url": "https://aa.com.tr/en/economy/amazon-pulls-ai-toys-in-australia-over-child-safety-concerns/4169963",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "Google researcher finds a year-old backdoor in Debian's Anacron package",
+          "points": [
+            "Debian packages 2.3-46 through 2.3-53 carry code that can run a payload as root; tracked as CVE-2026-159651.",
+            "Affects Debian testing (Forky), Kali Rolling and Ubuntu 26.10; Debian 13 Trixie ships 2.3-43 and is not affected.",
+            "Fixed in Debian 2.3-53.1 and Ubuntu 2.3-50ubuntu1.1; worth checking any container images or VMs built on testing or 26.10."
+          ],
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Gaming & modding",
+      "stories": [
+        {
+          "headline": "Roblox pays Texas US$75M to settle its child safety lawsuit",
+          "points": [
+            "Terms include stronger age verification, tighter limits on adult-child chat, default screen time limits for under-13s and parental alerts.",
+            "Compliance will be checked by independent third-party audits.",
+            "It still faces new suits from the FTC, Pennsylvania and Utah filed days earlier."
+          ],
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+    "why": "A clear wrap of the Australian tech and cyber policy fights heading into the year you start at Bankwest.",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil"
+  }
+}
