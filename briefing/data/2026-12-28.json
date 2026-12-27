@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-28",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "SK hynix starts mass production of HBM4E, about three months ahead of Samsung",
+          "points": [
+            "First part is an 8-high, 32GB stack running above 16Gbps per pin, with SK hynix claiming over 20% better power efficiency than HBM4.",
+            "Samsung reportedly plans HBM4E mass production in March 2027; a 12-high 48GB SK hynix version has been sampling since June.",
+            "No customers, volumes or prices named, but the early ramp lets SK hynix get production units into customer qualification first."
+          ],
+          "url": "https://chipdispatch.com/articles/sk-hynix-pulls-hbm4e-mass-production-forward-with-32gb-8-high-stacks",
+          "update": false
+        },
+        {
+          "headline": "AI-assisted attackers hit settlement accounts at more than 50 Chinese payment firms",
+          "points": [
+            "Caixin says attackers broke into companies' internal management systems, altered them and sent transfer orders straight to banks; one firm lost millions of yuan.",
+            "Most of those bank links run on Kingdee and Yonyou business software, which makes the ERP-to-bank connection the weak point.",
+            "First such case in mainland China since the global wave of AI-assisted attacks on financial systems began in late September; regulators issued a warning on Friday and more attacks were expected over the weekend."
+          ],
+          "url": "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Google adds cryptanalysis safeguards to Gemini, following Anthropic and OpenAI",
+          "points": [
+            "Gemini Carbon and Neon now refuse help breaking widely used cryptography or weakening the hardness assumptions under it.",
+            "Post-quantum migration, library use, security reviews and textbook cryptanalysis stay allowed; Google admits some legitimate requests will be refused.",
+            "All three big US labs now have the restriction: Anthropic from 8 December, OpenAI from 17 December."
+          ],
+          "url": "https://startupfortune.com/google-blocks-gemini-from-helping-break-widely-used-cryptography/",
+          "update": false
+        },
+        {
+          "headline": "OpenAI claims a proof of the full Birch and Swinnerton-Dyer conjecture",
+          "points": [
+            "Eight manuscripts posted on 25 December, about 2,478 pages, written by an unreleased internal model.",
+            "Goes beyond the 19 December rank-only claim to the exact leading term of the L-function, which is the full Millennium Prize statement.",
+            "Only about 42% is formalised in Lean and OpenAI itself says unformalised parts could have issues; no independent mathematician has checked it yet."
+          ],
+          "url": "https://mlq.ai/news/openai-claims-full-birch-and-swinnerton-dyer-proof-leading-term-included/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "Ruby 4.1 ships with production-ready ZJIT and a 16% memory cut",
+          "points": [
+            "ZJIT beats YJIT on 30 of 49 rubybench benchmarks but still trails it by about 3% on app-like workloads; enable with --zjit.",
+            "railsbench memory drops to 96 MB, and per-Ractor GC made a 16-Ractor JSON benchmark about 8.6x faster than Ruby 4.0.",
+            "RubyGems can now sign gems with post-quantum ML-DSA, and official Windows x64 and ARM64 binaries are available."
+          ],
+          "url": "https://linuxiac.com/ruby-4-1-released-with-production-ready-zjit-lower-memory-usage/",
+          "update": false
+        },
+        {
+          "headline": "OpenCode developers release Blood, a Rust-like systems language",
+          "points": [
+            "Compile-time ownership and borrow checking with no GC and no explicit lifetime annotations, plus refinement types and model checking built in.",
+            "Self-hosting compiler targeting native code and WebAssembly, MIT licensed.",
+            "Early stage: the ownership checker still accepts some unsafe programs and there are no compatibility promises before 1.0."
+          ],
+          "url": "https://linuxiac.com/opencode-developers-unveil-blood-a-new-systems-programming-language/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Electrolux says card skimmer may have hit 18,000 Australian shoppers",
+          "points": [
+            "Anyone who paid at checkout between 1 September and 25 December on the Electrolux, Westinghouse, AEG, BeefEater or Unilux Accessories sites may be affected.",
+            "Names, addresses, phone numbers and card details were exposed; the code came in through access held by a third-party supplier.",
+            "Payments were restored on Boxing Day; Electrolux says it will contact affected customers once its care centre reopens Tuesday."
+          ],
+          "url": "https://itwire.com/business-it-news/security/electrolux-restores-australian-online-stores-as-18-000-shoppers-face-potential-card-breach",
+          "update": false
+        },
+        {
+          "headline": "One attacker used Claude Code and ARTEX to breach up to nine South Korean banks",
+          "points": [
+            "A 26-year-old Chinese national allegedly exposed data on about 68,000 people in October, including income figures and personal-loan limits.",
+            "Korean police are tracing the intrusion through IP addresses in about a dozen countries; no arrests yet.",
+            "CrowdStrike says bank patch windows have shrunk from 30 days to under one day, and 90% of 2026's AI-assisted attacks reportedly landed in Q4."
+          ],
+          "url": "https://www.ibtimes.sg/26-year-old-hacker-uses-claude-code-artex-breach-9-south-korean-banks-exposing-68000-peoples-98076",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "Distrobox 2.0 is a full rewrite in Go",
+          "points": [
+            "Now a single binary with create, enter and assemble subcommands, replacing the old POSIX shell scripts.",
+            "Existing flags, configs, manifests and 1.x containers keep working; distrobox migrate --all moves containers to the new layout.",
+            "Better NVIDIA and AMD ROCm GPU integration, and a Go library for other tools to embed it."
+          ],
+          "url": "https://linuxiac.com/distrobox-2-0-is-here-completely-rewritten-in-go/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Gaming & modding",
+      "stories": [
+        {
+          "headline": "PlayStation's new privacy policy allows AI training on player data with no opt-out",
+          "points": [
+            "Version 10 of Sony's now-global policy says personal information may be used to develop and train AI and machine learning systems.",
+            "There is no toggle for AI training, only for ads, recommendations, marketing and voice transcription.",
+            "It took effect on 29 September but notification emails only went out this month."
+          ],
+          "url": "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Your Dependencies Now Ship Prompts: 702 Live Packages Bundling SKILL.md and AGENTS.md Files",
+    "why": "Original scan of 10,096 npm, PyPI, Go and Rust packages showing how agent instruction files are quietly becoming a supply chain surface.",
+    "url": "https://njannasch.dev/blog/packages-shipping-skill-md-agent-instructions/"
+  }
+}
