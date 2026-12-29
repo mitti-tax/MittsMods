@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-30",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Google says an intruder copied code for Gemini 4 Hydrogen and Carbon",
+          "points": [
+            "The attacker got into a standalone cloud testing environment on 24 and 25 December by abusing a flaw involving an employee credential; Google has not said what the flaw was.",
+            "Google says there are no signs of model tampering, insider help, or access to customer, user or training data, and no evidence other models, including unreleased ones, were touched.",
+            "Access is blocked and Google is working with law enforcement."
+          ],
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "update": false
+        },
+        {
+          "headline": "Citrix Endpoint Management cloud breached through a flaw CISA flagged 36 days earlier",
+          "points": [
+            "On 24 December an attacker exploited CVE-2026-90436 in Apache Axis 1.4, an unsupported component CISA added to its exploited list on 18 November, and copied customer data.",
+            "Citrix treats every stored credential, access token and API key for affected customers as exposed, and has not said how many customers were hit.",
+            "All cloud customers are told to rotate keys, tokens and certificates, reset linked Active Directory and Entra ID credentials, and change Wi-Fi and VPN passwords pushed to devices.",
+            "Self-hosted XenMobile Server is being exploited too; fixes for 10.15 and 10.16 shipped Monday."
+          ],
+          "url": "https://thenextweb.com/news/citrix-endpoint-management-cloud-breach-credentials",
+          "update": false
+        },
+        {
+          "headline": "Wyoming declares a state of emergency over a run of cyberattacks",
+          "points": [
+            "Governor Mark Gordon's order lists four incidents since 8 December, with officials saying the 20 and 25 December attacks were AI-assisted and went after machine encryption keys.",
+            "Personal data on state employees and members of the public was taken, mainly in a 2am Christmas Day attack. No ransomware was found.",
+            "Five National Guard members are assigned to the response alongside CISA analysts. Several state sites, including the Secretary of State's, have been down since the week of 21 December."
+          ],
+          "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks",
+          "update": false
+        },
+        {
+          "headline": "US removes memory maker CXMT from the Pentagon's Chinese military companies list",
+          "points": [
+            "The notice cites an 18 August appeals court ruling. CXMT is the world's fourth-largest DRAM maker.",
+            "The Pentagon can re-list it on new grounds, and a separate law banning its chip technology may still limit buyers such as Apple."
+          ],
+          "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Meta open-sources Stem Fission, a music stem splitter under the MIT licence",
+          "points": [
+            "Splits songs into vocals, drums, bass and other. Three checkpoints: Large (1.03B params, about 7 GB VRAM), Small (444M, about 4 GB) and a vocal dereverb model.",
+            "Scores 14.97 dB average cSDR on MUSDB18-HQ, against 12.14 dB for Logic Pro's separator and 9.27 dB for Demucs.",
+            "In a blind listening test listeners rated its output about the same as the real studio stems."
+          ],
+          "url": "https://mlq.ai/news/meta-releases-stem-fission-music-separator-hitting-1497-db-on-musdb18-hq/",
+          "update": false
+        },
+        {
+          "headline": "Ant Group's robotics spin-off Robbyant raises about US$840M",
+          "points": [
+            "The 6 billion yuan Series A values it at roughly US$3B.",
+            "Money goes to embodied foundation models and getting robots into commercial deployments."
+          ],
+          "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "Ansible Galaxy taken offline after a zero-day exposed registry secrets",
+          "points": [
+            "On 7 December an attacker abused a flaw in Galaxy's import worker, uploading six malicious collections in about 16 minutes. Red Hat pulled the site after Lava reported it on 26 December.",
+            "Exposed: 62 GitHub user tokens, 31 Galaxy API tokens, an AWS key pair, the GitHub OAuth client secret, the Django secret key and admin password hashes. The database held 38,215 accounts.",
+            "If you use Galaxy: audit collections pulled since 7 December, verify them against signatures, rotate publishing tokens, and revoke the Ansible Galaxy OAuth app in your GitHub settings."
+          ],
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "NEXTDC rejects the Goodman and Digital Realty plan, saying control needs a takeover premium",
+          "points": [
+            "Their vehicle, Ackland, built a 19.9% stake in about five weeks and proposed board seats, swapping Digital Realty's ANZ colocation assets for new NEXTDC shares, and NEXTDC exiting Asia.",
+            "Chair Doug Flynn said they should bid for every share at a control price. The board says it is talking to other interested parties."
+          ],
+          "url": "https://wtvbam.com/2026/12/28/australias-nextdc-rebuffs-goodman-digital-realty-proposal-tells-them-to-pay-up-for-control/",
+          "update": false
+        },
+        {
+          "headline": "Bunnings tells more online shoppers their data may have been accessed",
+          "points": [
+            "Emails went out on 26 and 27 December, including to some customers earlier told they were not affected. The first breach, found 9 December, hit about 70,000 customers and suppliers.",
+            "Possibly exposed: names, emails, addresses, phone numbers, order details and Flybuys numbers. Bunnings says no passwords, dates of birth or card details."
+          ],
+          "url": "https://abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "Gitea 29 adds merge queues and immutable releases, plus 150+ security fixes",
+          "points": [
+            "Details of the security fixes are held back for about two weeks, so upgrade soon if your instance is exposed.",
+            "New: required merge queues on protected branches, applyable suggested changes in reviews, immutable releases, built-in project board automation, and OIDC tokens for AWS and Azure in Actions.",
+            "Breaking: needs Git 2.43+ (not 2.43.1), ignores access tokens in URL query strings by default, and renamed cookies will sign everyone out."
+          ],
+          "url": "https://linuxiac.com/gitea-29-released-with-over-150-security-fixes-merge-queues/",
+          "update": false
+        },
+        {
+          "headline": "OpenSSH 10.7 lands a record batch of fixes, much of it found with AI",
+          "points": [
+            "More code changes since 10.6 than in all of 2025, which the project puts down partly to AI-assisted bug finding, including Anthropic's scanner. Releases will come more often.",
+            "Fixes a remotely exploitable client use-after-free in a non-default multiplexing mode and a Kerberos ticket substitution bug.",
+            "ssh-keygen now defaults to ECDSA P-384 instead of Ed25519, and hybrid ML-DSA-87 signatures are added. Server-side compression and weak DH groups are next to go."
+          ],
+          "url": "https://linuxiac.com/openssh-10-7-released-with-an-unprecedented-number-of-bug-fixes/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "Ansible Registry Breach: Full Technical Details",
+    "why": "A clear walkthrough of how a docs-rendering step in a package registry turned into code execution and leaked its secrets.",
+    "url": "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+  }
+}
