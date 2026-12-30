@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-31",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "Oracle can borrow up to US$15.7B from Broadcom to buy OpenAI's Jalapeño chips",
+          "points": [
+            "Fixed 5.5% rate, drawable until March 2029, each drawdown repaid quarterly over five years. Oracle and Broadcom both filed statements without naming the chip; The Information's sources say it's Jalapeño.",
+            "Jalapeño is the inference chip OpenAI and Broadcom unveiled in June, meant to cut OpenAI's reliance on Nvidia GPUs.",
+            "Broadcom is now lender, chip designer and networking supplier on the same deal, the kind of circular financing Nvidia has been criticised for.",
+            "Feeds the roughly US$300B of compute OpenAI plans to buy from Oracle over about five years."
+          ],
+          "url": "https://www.techzine.com/news/infrastructure/146878/oracle-borrows-15-7-billion-from-broadcom-for-openai-chip/",
+          "update": false
+        },
+        {
+          "headline": "Incident response firms are turning clients away as AI-driven attacks swamp them",
+          "points": [
+            "LevelBlue says daily requests for help are about five times early-September levels. CrowdStrike counted 457 AI-assisted intrusions in November, up from 42 in September.",
+            "Palo Alto's Unit 42 expects 30%+ more cases this year, each taking 63% more hours; its 300 to 400 responders are working about 80-hour weeks.",
+            "In Australia, CI-ISAC raised its alert level to High and told members to plan as if no outside help is coming.",
+            "Caveat: most firms sounding the alarm also sell response retainers, and some providers say retained clients are still being served."
+          ],
+          "url": "https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Anthropic drops default zero data retention for Opus 5.6 API customers",
+          "points": [
+            "Prompts and responses can now be kept for 30 days by Anthropic or the cloud provider (AWS, Google, Microsoft). Requests without a ZDR approval return an error. Consumer plans are unaffected.",
+            "ZDR is still available to approved customers, but not every applicant gets in, and safety-flagged messages can be kept up to two years.",
+            "Anthropic says it needs the data to catch attacks spread across many harmless-looking sessions. Alternatives: stay on Opus 5.5 or older, or use a beta that keeps data in your own cloud.",
+            "OpenAI is pitching its own ZDR offer to unhappy customers."
+          ],
+          "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+          "update": false
+        },
+        {
+          "headline": "Meta's AI chief Alexandr Wang apologises after leaked audio from a private founders' retreat",
+          "points": [
+            "The NYT published excerpts of a 45-minute talk from summer 2025 in which Wang called humans stupid, used a slur, and predicted a few AI labs including Meta would soon control the global economy.",
+            "He also called Meta's existing AI work a mess and said he aimed to fully disempower the people running it.",
+            "Wang called the remarks dumb and wrong but says they were taken out of context; host Greenoaks says the session was off the record and recorded illegally."
+          ],
+          "url": "https://fortune.com/2026/12/30/alexandr-wang-meta-apology-humans-so-stupid-leaked-audio/",
+          "update": false
+        },
+        {
+          "headline": "Altman, Amodei, Pichai, Zuckerberg and Musk called to a 9 February House AI hearing",
+          "points": [
+            "Incoming House Energy and Commerce chair Frank Pallone announced it, promising strong, enforceable AI guardrails.",
+            "Pallone and current Republican chair Brett Guthrie jointly backed national AI legislation for 2027 earlier this month, so a federal bill looks bipartisan in intent."
+          ],
+          "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "CVSS 10 flaw in ByteDance's UI-TARS MCP servers is being exploited, and npm still ships the bad version",
+          "points": [
+            "CVE-2026-81735: the HTTP-mode MCP servers bind to all interfaces with no auth, so anyone who can reach them can run shell commands as that user.",
+            "ByteDance merged a fix in July but never published it to npm, then archived the repo in November. Still affected: mcp-http-server 1.2.4, @agent-infra/mcp-server-commands 1.2.29, @agent-infra/mcp-server-filesystem 1.2.29.",
+            "Fix: remove it, or switch to stdio transport. Pluto Security says any machine that exposed the server should be treated as compromised and its credentials rotated."
+          ],
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "update": false
+        },
+        {
+          "headline": "Apache Software Foundation breached through its public Apache Syncope demo",
+          "points": [
+            "The demo handed out admin credentials, and a connector bundled by default let admins run server commands (CVE-2026-149407). The intruder reached internal systems, backups and stored credentials.",
+            "ASF says no project source code or releases were touched, and it has rotated possibly exposed credentials.",
+            "Syncope users: upgrade to 4.1.5 or 4.2.0, remove the ConnId CMD connector JAR on any version, and restart Core. The 3.0 and 4.0 branches get no fix."
+          ],
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Bank cyberattacks across Asia moved about US$20M this year, and slower transfers may follow in 2027",
+          "points": [
+            "CNBC's count covers Singapore, India, Taiwan and Indonesia, before recoveries. The latest is Maybank Singapore, which is reimbursing customers after unauthorised transfers.",
+            "The pattern is AI-assisted phishing and session-token theft, with money pushed through mule accounts faster than fraud teams can react.",
+            "Expected responses: lower default daily limits, cooling-off delays for new payees, more biometric step-up checks and stricter device binding."
+          ],
+          "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "Ubiquiti fixes critical UniFi OS auth bypass and directory flaws",
+          "points": [
+            "10 flaws fixed. The worst are rated 9.6 (path control and missing authorisation) and 9.0 (session isolation that can bypass authentication).",
+            "Update to UniFi OS 6.1.13+ on Dream Machines, Dream Routers, Cloud Keys, Cloud Gateways, NVRs and NAS; Express 7 to 5.2.18+; UniFi OS Server to 6.0.27+.",
+            "No exploitation seen yet."
+          ],
+          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+          "update": false
+        },
+        {
+          "headline": "QEMU vhost-net VM escape needs a full VM stop and start, not just a reboot",
+          "points": [
+            "CVE-2026-137688 is a use-after-free in vhost-net, present since QEMU 5.1.0. Red Hat rates it 8.2.",
+            "Proxmox VE has a fix in pve-qemu-kvm 11.1.3-5 (11.1.3-7 in testing fixes an OVMF/virtiofs boot issue). Debian and Ubuntu packages aren't out yet.",
+            "Each guest keeps running the old QEMU process until it fully powers off, so rebooting from inside the guest doesn't help. Host netcup is force power-cycling customer VPSes."
+          ],
+          "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+          "update": false
+        },
+        {
+          "headline": "Linux man-pages maintainer pauses work after losing two sponsors",
+          "points": [
+            "Alejandro Colomar says sponsors fell from five to three and the yearly renewal makes the work unaffordable, so he's stopping indefinitely.",
+            "It also stalls his work on shadow, which provides useradd, usermod and groupadd. Requests to the Sovereign Tech Agency went unanswered, and the Linux Foundation contributed no money itself."
+          ],
+          "url": "https://linuxiac.com/linux-man-pages-maintainer-steps-away-after-losing-two-sponsors/",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "The moments that shaped technology in Australia and New Zealand in 2026",
+    "why": "A local wrap of the year: SMS Sender ID Register, new privacy rules on automated decisions, and what changed for ANZ tech before you start at Bankwest.",
+    "url": "https://www.techfinitive.com/features/the-moments-that-shaped-technology-in-australia-and-new-zealand-in-2026/"
+  }
+}
