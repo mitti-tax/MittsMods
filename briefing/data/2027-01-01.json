@@ -1,0 +1,145 @@
+{
+  "date": "2027-01-01",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "NIST bars new P-256 and Ed25519 signatures after 2027, citing AI-found weaknesses",
+          "points": [
+            "Curves under 384 bits are deprecated now and disallowed for new signatures and key exchange after 31 Dec 2027, eight years earlier than NIST planned in October. Verifying existing signatures stays allowed.",
+            "NSA, CISA, NIST, ODNI and ONCD say maths discoveries by US AI labs put some public-key crypto at risk, but name no labs or findings and document no attack.",
+            "Mitigate immediately: DSA, IKE DH groups 22 to 24, and pairing-based crypto. Longer term move to ML-KEM and ML-DSA or SLH-DSA.",
+            "RSA and P-384+ are deprecated after 2028 and disallowed for new use from 2033. Chrome distrusts P-256 CA keys from 15 March 2027."
+          ],
+          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+          "update": false
+        },
+        {
+          "headline": "Anthropic says it blocked intrusion attempts similar to the one that hit Google",
+          "points": [
+            "Reuters reports the attempts came around the same time as the Gemini 4 code theft. Anthropic says no code, models, weights or customer data were taken.",
+            "Dario Amodei said security is the company's top priority for 2027 and it needs to get much stronger.",
+            "Not yet known whether the same actor was behind both."
+          ],
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+          "update": false
+        },
+        {
+          "headline": "Virginia becomes at least the fifth US state this month to declare a cyber emergency",
+          "points": [
+            "The 45-day order frees up to US$12M, activates the National Guard for cyber work and lets agencies skip normal procurement.",
+            "Recent hits include unemployment systems, eight systems across four agencies via a .NET attack, and Social Services over Christmas.",
+            "Follows Maryland, Missouri, Kansas and Wyoming. Cloudflare says incident response calls are up 3,000% since 1 December."
+          ],
+          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+          "update": false
+        },
+        {
+          "headline": "Zoho confirms customer records were stolen after two staff accounts were taken over",
+          "points": [
+            "Social engineering got attackers into two employee accounts, one of which was used to copy the customer records system.",
+            "Exposed: contact details, company addresses, subscription, invoice and contract details, and sales and support history.",
+            "Zoho says passwords, card and bank numbers, and data stored in its apps were not exposed. No customer count given."
+          ],
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "Gemini Flash API prices double from today, and Alibaba retires four Qwen API models",
+          "points": [
+            "Gemini 3.8 Flash and 3.6 Flash go to US$1.50 input and US$7.50 output per million tokens from 1 January.",
+            "Alibaba has stopped selling qwen-max, qwen-plus, qwen-flash and qwen-long and will shut them down on 1 March, so anyone on them needs to migrate."
+          ],
+          "url": "https://www.implicator.ai/llm-meter-week-of-dec-30-2026/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "GitHub patches a control-plane flaw that could have compromised some Actions workflows",
+          "points": [
+            "Actions ran with reduced availability on 30 December while the fix rolled out, with run start and runner group update delays.",
+            "GitHub says patching is complete and users don't need to do anything. A detailed report is promised with no date."
+          ],
+          "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+          "update": false
+        },
+        {
+          "headline": "Terminal Vim runs commands when you open a crafted text file",
+          "points": [
+            "Affects terminal Vim before 9.2.1608, released 27 December. GVim is not affected.",
+            "No prompt or keypress needed, and the default modelinestrict setting does not stop it. Public PoCs exist, no attacks reported yet.",
+            "Upgrade, and be careful opening files from untrusted repos, including tags files."
+          ],
+          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+          "update": false
+        },
+        {
+          "headline": "Android 12+ switches to hybrid post-quantum TLS by default",
+          "points": [
+            "X25519MLKEM768 becomes the preferred TLS 1.3 key exchange, rolling out through January, with fallback to classical curves.",
+            "Public P-256 CA roots will lose trust on Android shortly after Chrome's 15 March 2027 cutoff, so move server certs to P-384 ECDSA or RSA.",
+            "App devs should drop static cert pinning, custom TrustManagers and old OkHttp (below 3.12), and check servers handle multi-packet ClientHellos."
+          ],
+          "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "CommSec international trading clients had passport and ID images stolen via verification vendor AU10TIX",
+          "points": [
+            "AU10TIX found the breach on 25 November and disclosed it 5 December. CommSec, owned by CBA, says it only learned of its exposure on 21 December.",
+            "Stolen data includes passport or photo ID copies, and in at least one case the selfie used for the ID check. CommSec hasn't said how many clients.",
+            "Coinbase, Saxo and Payoneer customers are also affected. Affected people are told to report the passport to the Australian Passport Office."
+          ],
+          "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210",
+          "update": false
+        },
+        {
+          "headline": "Stolen lender credentials used to pull Equifax Australia credit files, followed by fake loan attempts",
+          "points": [
+            "An attacker used credentials belonging to an Equifax lending customer to access credit files over three days. Total number not disclosed.",
+            "People notified saw attempts to take out $1,000 loans in their names through Pepper Money, which says it didn't make the checks and wasn't breached.",
+            "Equifax has cut the access and will post notices and place blocks on affected credit reports."
+          ],
+          "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "ZeroTier breached through a suspected zero-day, tells hosted users to recreate their networks",
+          "points": [
+            "Attackers were inside 18 to 22 December via the Legacy Central platform, reaching internal databases, limited billing data and possibly code repos.",
+            "Hosted controller keys may have been accessed, which could let someone add devices to networks. Self-hosted controllers, ZeroTier One and traffic encryption are not affected.",
+            "Action for hosted users: recreate networks and move devices over, reset and re-enrol MFA, and audit for unknown devices or admins."
+          ],
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "NIST Ends New Use of P-256 and Ed25519 After 2027 as Five US Agencies Name the Cryptography to Replace First",
+    "why": "Detailed tables and timelines for what to migrate first, useful context before you hit this in a bank's crypto inventory.",
+    "url": "https://postquantum.com/security-pqc/nist-deprecates-p256-ed25519/"
+  }
+}
