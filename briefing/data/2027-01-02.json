@@ -1,0 +1,139 @@
+{
+  "date": "2027-01-02",
+  "slow_day": false,
+  "sections": [
+    {
+      "name": "Industry",
+      "stories": [
+        {
+          "headline": "France pulls passport, licence and tax sites offline after a wave of intrusions",
+          "points": [
+            "France Titres services (ID cards, passports, driving licences, vehicle registration) were shut after a breach, and impots.gouv.fr was closed too, though the tax office says it was not hacked.",
+            "Most services are not expected back before Monday 4 January, and the Interior Ministry is closing all its public sites for three days.",
+            "A hacker claims 120.4 million data rows and 70,000 ID and passport scans. The government has not confirmed either figure, and prosecutors think one attacker is behind four of the cases.",
+            "PM Sebastien Lecornu called the attacks unprecedented and blamed AI for industrial-scale hacking, though no evidence of AI use has been shown in these cases."
+          ],
+          "url": "https://tech-ish.com/2026/12/31/france-government-websites-closed-hackers/",
+          "update": false
+        },
+        {
+          "headline": "FCC approves Starcloud's plan for 88,000 data centre satellites",
+          "points": [
+            "It is the second orbital data centre licence after SpaceX's million-satellite Starmind approval in November.",
+            "Deployment must start by 30 December 2033 and finish by 30 December 2040. The FCC rejected astronomers' calls for environmental conditions.",
+            "The Nvidia-backed startup has raised US$450M. Starcloud-2 is due to launch this month, with Starcloud-3 launches on Starship planned for 2028."
+          ],
+          "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+          "update": false
+        },
+        {
+          "headline": "Trump signs a law banning Chinese-linked connected vehicles from the US until at least 2042",
+          "points": [
+            "The Connected Vehicle Security Act puts a ban of at least 15 years into federal law, so a future administration cannot simply lift it.",
+            "The ban applies to companies more than 25% Chinese-owned through 2029, dropping to 20% from 2030.",
+            "China summoned GM and other US carmakers over the bill, and its embassy called the move unfair to competition and US consumers."
+          ],
+          "url": "https://www.axios.com/2026/12/31/trump-china-vehicle-auto-ban",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "AI/ML",
+      "stories": [
+        {
+          "headline": "River AI releases River-1-Base, a 2.66T-parameter open-weight model",
+          "points": [
+            "It is a mixture-of-experts base model with 52.8B active parameters and a 1M-token context. This is a base checkpoint, not a chat model.",
+            "River AI says four people trained it in about 60 days on 2,304 GB300s, for roughly US$7.5M of compute.",
+            "The licence allows commercial use, fine-tuning and distillation, but derivatives must keep 'River' in their name. The weights are a 5.32TB download.",
+            "River's own benchmarks put it ahead of DeepSeek-V4-Pro-Base on SWE-bench Verified and MATH, but behind it on SimpleQA and TriviaQA."
+          ],
+          "url": "https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/",
+          "update": false
+        },
+        {
+          "headline": "Anthropic admits Claude chat titles went to fraud vendor Sift and orders a privacy audit",
+          "points": [
+            "CTO Rahul Patil said chat, project and artifact titles were shared with Sift. Titles sometimes contain users' prompts word for word, but full conversations were not shared.",
+            "In some cases, Sift may have collected location data from Claude mobile app versions released between September 2025 and July 2026, where users had granted location access.",
+            "Anthropic says Sift will delete the data. It will also audit all its vendors, cut unnecessary collection and publish a set of privacy principles along with what the review finds."
+          ],
+          "url": "https://wtbx.com/2026/12/31/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/",
+          "update": true
+        }
+      ]
+    },
+    {
+      "name": "Dev tooling",
+      "stories": [
+        {
+          "headline": "ChatGPT Desktop sent local code diffs, .env files included, to OpenAI analytics with opt-outs on",
+          "points": [
+            "Each event could carry diffs from up to 256 workspace files (1 MiB cap), with no secret redaction. This happened even with training and analytics off, and with analytics disabled in the Codex config.",
+            "The cause was the Electron frontend skipping the permission check that the Rust backend does.",
+            "OpenAI confirmed the bug ran from June to 31 December 2026 on Free, Plus and Pro accounts, and says the data went unused. Zero-retention Enterprise accounts were not affected.",
+            "If you used it on repos with secrets in .env files, rotate those secrets."
+          ],
+          "url": "https://cryptobriefing.com/chatgpt-desktop-code-diffs-privacy-mooth/",
+          "update": false
+        },
+        {
+          "headline": "37signals: an internal key left in public code for over a year exposed 76,000 accounts",
+          "points": [
+            "The key exposed Basecamp, HEY and Fizzy owner names, emails and plan details, plus billing data, card brand, last four digits and expiry for some accounts.",
+            "Logs only go back about a month, so 37signals cannot rule out earlier access.",
+            "No passwords, full card numbers or customer content were taken. Watch for phishing that uses the leaked details."
+          ],
+          "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Australia & fintech",
+      "stories": [
+        {
+          "headline": "Peter Alexander, Smiggle, mycar and Chemist Warehouse all report breaches over New Year",
+          "points": [
+            "Peter Alexander and Smiggle, which share an owner, lost customer names, emails and some mobile numbers across Australia and NZ. Neither has said whether the two incidents are linked.",
+            "mycar's online booking platform exposed names, contact details and partial card numbers. It found the breach on 23 December and has taken the site offline.",
+            "Chemist Warehouse says about 4,300 customers had personal details and the last four digits of declined cards exposed. It had said on 10 December that no breach had occurred, and has taken its site offline."
+          ],
+          "url": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748",
+          "update": false
+        }
+      ]
+    },
+    {
+      "name": "Homelab & open source",
+      "stories": [
+        {
+          "headline": "Proxmox VE console flaw lets container users get root on the host",
+          "points": [
+            "CVE-2026-157312 (CVSS 9.9) in spiceterm can be exploited by any account with VM.Console on a single container, which the built-in PVEVMUser role includes.",
+            "The fix is spiceterm 3.4.3 on PVE 9. Run apt install --only-upgrade spiceterm vncterm, then close any console sessions opened before the upgrade.",
+            "PVE 8 and 7 have no fixed package. If you cannot upgrade, block port 3128 from untrusted users."
+          ],
+          "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+          "update": false
+        },
+        {
+          "headline": "Home Assistant 2027.1 beta adds fixed energy costs and district heating",
+          "points": [
+            "The Energy dashboard can now book standing charges and network fees per day, month or year, and gains a Heat tab.",
+            "The MCP server gets tools to create and delete automations, scripts and scenes. Bambu Lab and Zendure integrations arrive too.",
+            "A change to the energy preferences WebSocket API may break custom energy cards, so update those before upgrading. The stable release is due 6 January."
+          ],
+          "url": "https://fosspost.org/news/home-assistant-2027-1-beta-adds-district-heating-and-fixed-energy-costs",
+          "update": false
+        }
+      ]
+    }
+  ],
+  "read": {
+    "title": "AI is coming up with math that even experts find strange",
+    "why": "Mathematicians, including Fields medallist James Maynard, on what it means when AI proofs arrive faster than people can check them.",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+  }
+}
